@@ -22,7 +22,7 @@
                         @csrf
                         @method('DELETE')
                         <button type="submit" class="btn sm-btn btn-warning m-3">
-                            Delete
+                            Del
                         </button>
                     </form>
                     <a href="{{ route('admin.cards.edit', $card->id) }}" class=" btn btn-sm btn-primary ">
