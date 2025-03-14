@@ -14,5 +14,6 @@ jobs:
 
       - name: Deploy to VPS
         run: |
-          sudo cp -r . /var/www/onalo-media
-          sudo chown -R deployer:deployer /var/www/onalo-media
+         cd /home/onalo-media/onalo-media-group
+         git pull
+         sudo systemctl restart nginx
