@@ -13,7 +13,7 @@
         <meta name="author" content="Łukasz Holeczek">
         <meta name="keyword" content="Bootstrap,Admin,Template,Open,Source,jQuery,CSS,HTML,RWD,Dashboard">
         <title>Onalo Media Admin Panel</title>
-<link rel="icon" href="{{ asset('images/Logo3.png') }}" type="image/png">
+<link rel="icon" href="{{ asset('images/Logo3.PNG') }}" type="image/png">
 
         
         <meta name="theme-color" content="#ffffff">
@@ -38,21 +38,15 @@
     .sidebar-nav .nav-item:hover {
         background-color: #660000; /* Darker shade of maroon */
     }
-    .sidebar-nav .nav-link:hover {
-        color: black !important; /* Ensure text color stays white */
-    }
-
-    .sidebar-nav .nav-icon:hover {
-        color: black !important; /* Ensure text color stays white */
-    }
+    
 </style>
       </head>
       <body>
-        <div class="sidebar sidebar-fixed border-end" id="sidebar" style="background-color: maroon; color: white;">
+        <div class="sidebar sidebar-fixed border-end" id="sidebar" style="background-color: #800000; color: white;">
             <div class="sidebar-header border-bottom" style="background-color: #800000; color: white;">
                 <div class="sidebar-brand">
                     <div class="Logo-bg">
-                        <img src="{{ asset('images/Logo3.png') }}" alt="" style="width:100%; height:60px;">
+                        <img src="{{ asset('images/Logo.png') }}" alt="" style="width:100%; height:60px;">
                     </div>
                    
                 </div>

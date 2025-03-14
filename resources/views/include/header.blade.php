@@ -7,7 +7,7 @@
                     <!-- Logo -->
                     <div class="logo-container">
                         <div class="Logo-bg">
-                            <img src="{{ asset('images/Logo3.png') }}" alt="" style="width:100%; height:60px;">
+                            <img src="{{ asset('images/Logo.png') }}" alt="" style="width:100%; height:60px;">
                         </div>
                        
                     </div>

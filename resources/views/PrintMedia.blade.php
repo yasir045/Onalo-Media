@@ -4,7 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'Print Media')</title>
+    <title>PrintMedia</title>
+<link rel="icon" href="{{ asset('images/Logo3.PNG') }}" type="image/png">
 
     <!-- Styles -->
     <link rel="stylesheet" href="{{ asset('css/style.css') }}">
@@ -330,7 +331,7 @@
 
                 
             <!-- Customer Review -->
-            <div class="custom-testimonials-container">
+            {{-- <div class="custom-testimonials-container">
                 <span class="custom-testimonials-label" data-aos="fade-left" data-aos-duration="1000">
                     TESTIMONIALS
                 </span>
@@ -463,7 +464,7 @@
                 </div>
                 <button class="custom-carousel-btn custom-carousel-next nextBtn" id=""><img class="customer-icon"
                         src="../images/right-icon.svg" alt=""></button>
-            </div>
+            </div> --}}
             <!-- Pricing -->
             {{-- <div class="pricing-header">
                 <span class="pricing-badge" data-aos="fade-left" data-aos-duration="1000">

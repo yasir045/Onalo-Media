@@ -234,35 +234,35 @@
         <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 row-cols-xl-5 g-4 mb-2 text-center">
           <div class="col">
             <div class="text-body-secondary">Visits</div>
-            <div class="fw-semibold text-truncate">0 Users (0%)</div>
+            <div class="fw-semibold text-truncate">{{ $totalVisits }}</div>
             <div class="progress progress-thin mt-2">
               <div class="progress-bar bg-success" role="progressbar" style="width: 40%" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
             </div>
           </div>
           <div class="col">
-            <div class="text-body-secondary">Unique</div>
-            <div class="fw-semibold text-truncate">0 Users (0%)</div>
+            <div class="text-body-secondary">Recieved Applications</div>
+            <div class="fw-semibold text-truncate">{{ $applicationsCount }} Applications </div>
             <div class="progress progress-thin mt-2">
               <div class="progress-bar bg-info" role="progressbar" style="width: 20%" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100"></div>
             </div>
           </div>
           <div class="col">
-            <div class="text-body-secondary">Pageviews</div>
-            <div class="fw-semibold text-truncate">0 Views (0%)</div>
+            <div class="text-body-secondary">Total Team Members</div>
+            <div class="fw-semibold text-truncate">{{ $totalTeamMembers }}</div>
             <div class="progress progress-thin mt-2">
               <div class="progress-bar bg-warning" role="progressbar" style="width: 60%" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
             </div>
           </div>
           <div class="col">
-            <div class="text-body-secondary">New Users</div>
-            <div class="fw-semibold text-truncate">0 Users (0%)</div>
+            <div class="text-body-secondary">Total Blogs</div>
+            <div class="fw-semibold text-truncate">{{ $totalBlogs }}</div>
             <div class="progress progress-thin mt-2">
               <div class="progress-bar bg-danger" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
             </div>
           </div>
           <div class="col d-none d-xl-block">
-            <div class="text-body-secondary">Bounce Rate</div>
-            <div class="fw-semibold text-truncate">0%</div>
+            <div class="text-body-secondary">Total Open Jobs</div>
+            <div class="fw-semibold text-truncate">{{ $totalJobs }}</div>
             <div class="progress progress-thin mt-2">
               <div class="progress-bar" role="progressbar" style="width: 40%" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
             </div>

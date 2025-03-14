@@ -8083,21 +8083,7 @@ textarea.form-control-lg {
   background: var(--cui-sidebar-link-disabled-icon-bullet-bg);
   border-color: var(--cui-sidebar-link-disabled-icon-bullet-border-color);
 }
-.sidebar-nav .nav-link.disabled:hover {
-  color: var(--cui-sidebar-nav-link-disabled-color);
-}
-.sidebar-nav .nav-link.disabled:hover .nav-icon {
-  color: var(--cui-sidebar-nav-link-disabled-icon-color);
-}
-.sidebar-nav .nav-link.disabled:hover .nav-icon-bullet {
-  background: var(--cui-sidebar-link-disabled-icon-bullet-bg);
-  border-color: var(--cui-sidebar-link-disabled-icon-bullet-border-color);
-}
-.sidebar-nav .nav-link.disabled:hover.nav-dropdown-toggle::after {
-  background-color: var(--cui-sidebar-nav-group-indicator-hover-color);
-  -webkit-mask-image: var(--cui-sidebar-nav-group-indicator-hover-icon);
-  mask-image: var(--cui-sidebar-nav-group-indicator-hover-icon);
-}
+.s}
 @media (hover: hover), (-ms-high-contrast: none) {
   .sidebar-nav .nav-link:hover {
     color: var(--cui-sidebar-nav-link-hover-color);

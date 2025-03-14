@@ -17,7 +17,7 @@
 <footer class="footer-container">
     <div class="footer-section">
         <div class="Logo-bg">
-            <img src="{{ asset('images/Logo3.png') }}" alt="" style="width:; height:60px;">
+            <img src="{{ asset('images/Logo.png') }}" alt="" style="width:; height:60px;">
         </div>
         <p class="footer-description">© 2025 Onalo Media | Elevating Creativity, Empowering Brands.</p>
         <div class="social-icons">
