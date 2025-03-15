@@ -1,0 +1,29 @@
+name: Z-project-laravel-project
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+      - name: deploy to server
+        uses: appleboy/ssh-action@master
+        with:
+          host: ${{ secrets.SSH_HOST }}
+          username: ${{ secrets.SSH_USER }}
+          key: ${{ secrets.SSH_KEY }}
+          script: |
+            set -e  # Exit on error
+            cd /var/www/html/onalo-media-group || { echo "Directory not found"; exit 1; }
+            git pull origin main || { echo "Git pull failed"; exit 1; }
+            cp .env.example .env
+            php artisan config:cache
+            php artisan view:cache
+            php artisan optimize:clear
+            sudo service apache2 restart || { echo "Failed to restart Apache"; exit 1; }
