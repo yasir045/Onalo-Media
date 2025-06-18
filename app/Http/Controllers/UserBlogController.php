@@ -13,13 +13,13 @@ class UserBlogController extends Controller
         $blogs = Blog::latest()->get();
 
         
-        return view('Blog', compact('blogs'));
+        return view('blog', compact('blogs'));
     }
 
     public function home()
 {
     $blogs = Blog::latest()->get();
-    return view('Home', compact('blogs')); 
+    return view('home', compact('blogs')); 
 }
 
 
@@ -29,20 +29,20 @@ class UserBlogController extends Controller
         $blog = Blog::findOrFail($id);
 
         
-        return view('Blog', compact('blog'));
+        return view('blog', compact('blog'));
     }
 
     public function indexPrintMedia()
     {
         $cards = Card::where('category', 'print')->get();
-        return view('Printmedia', compact('cards'));
+        return view('printmedia', compact('cards'));
     }
 
     // Show Digital Media Cards on User Side
     public function indexDigitalMedia()
     {
         $cards = Card::where('category', 'digital')->get();
-        return view('Digitalmedia', compact('cards'));
+        return view('digitalmedia', compact('cards'));
     }
 
    

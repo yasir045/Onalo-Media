@@ -1,6 +1,6 @@
-<link rel="stylesheet" href="{{ asset('css/style.css') }}">
-@include('admin.header')
 
+@include('admin.header')
+<link rel="stylesheet" href="{{ asset('css/style.css') }}">
 <h1 class="text-center">Add Services to DigitalMedia</h1>
 
 <a href="create-card" class="btn btn-primary" style=" margin-left: 100px; margin-right: 100px; ">Add New Card</a>

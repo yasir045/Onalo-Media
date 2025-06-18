@@ -39,6 +39,12 @@
             </div>
         
             <div class="mb-3">
+                <label for="link" class="form-label">Page Link (Route or URL)</label>
+                <input type="text" name="link" class="form-control" id="link" placeholder="e.g. /services or https://example.com/page" required>
+            </div>
+
+            
+            <div class="mb-3">
                 <label for="image" class="form-label">Image</label>
                 <input type="file" name="image" class="form-control" id="image" required>
             </div>

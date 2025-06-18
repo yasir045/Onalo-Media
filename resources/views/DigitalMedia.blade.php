@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Digitalmedia</title>
 <link rel="icon" href="{{ asset('images/Logo3.PNG') }}" type="image/png">
-
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <!-- Styles -->
     <link rel="stylesheet" href="{{ asset('css/style.css') }}">
     <link rel="stylesheet" href="{{ asset('css/services.css') }}">
@@ -22,34 +22,49 @@
 <body>
     @include('include.header')
           {{-- banner --}}
-    <div class="service-banner">
+            <div class="service-banner">
                 <img src="../images/Digital-media-onalo.png" alt="">
             </div>
             <!-- Services -->
-            <div class="custom-card-container">
+           
+          
                 <!-- Card 1 -->
+
+
                 
-                <div class="custom-card-container" >
+                 <div class="custom-seo-container">
+                <div class="custom-blog-container text-center">
+                    <span class="custom-blog-badge" data-aos="fade-left" data-aos-duration="1000" style="width:140px"><h6>Our Services</h6></span>
+                    
+                </div>
+            
+                <h1 class="custom-seo-title">
+                    Features Loved by Clients of ONALO MEDIA
+                </h1>
+            
+                
+                
+                <!-- Services Section -->
+                <div class="row justify-content-center g-4" id="card-container">
                     @foreach ($cards as $card)
-                        <a href="{{ route('services') }}" style="text-decoration: none; width:270px; height:600px">
-                            <div class="custom-card1" data-aos="fade-up" data-aos-duration="700">
-                                <div class="custom-card-header">
-                                    <div class="custom-card-icon">
-                                        <img src="{{ asset($card->image) }}" alt="{{ $card->title }}">
+                        <div class="col-12 col-sm-6 col-md-6 col-lg-3 card-category" data-category="{{ $card->category }}">
+                           <a href="{{ $card->link }}" class="d-block text-decoration-none h-100">
+                                <div class="custom-card1 h-100 d-flex flex-column justify-content-start" data-aos="fade-up" data-aos-duration="700">
+                                    <div class="custom-card-header mb-3">
+                                        <div class="custom-card-icon">
+                                            <img src="{{ asset($card->image) }}" alt="{{ $card->title }}" class="img-fluid">
+                                        </div>
                                     </div>
+                                    <h1 class="custom-card-heading">{{ $card->title }}</h1>
+                                    <p class="custom-card-description">{{ $card->description }}</p>
                                 </div>
-                                <h1 class="custom-card-heading">{{ $card->title }}</h1>
-                                <p class="custom-card-description">{{ $card->description }}</p>
-                                <div class="custom-card-footer">
-                                    <button class="custom-card-btn">
-                                        <img src="../images/arrow-up-right.png" alt="Right Arrow">
-                                    </button>
-                                </div>
-                            </div>
-                        </a>
+                            </a>
+                        </div>
                     @endforeach
                 </div>
-            </div>    
+            </div>
+            
+
                 
                
                
@@ -145,8 +160,7 @@
                     <div class="custom-work-description text-center" data-aos="fade-up">
                         <h5>HOW WE WORK</h5>
                         <h2 class="h2_margin">Our Process For Delivering Results</h2>
-                        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has
-                            been the industry’s standard dummy text ever.</p>
+                        <p>We are here to assist you round the clock. Whether you have queries or need technical support, our team is always ready to help you with quick and effective solutions.</p>
                     </div>
                     <div class="custom-work-steps d-flex justify-content-center position-relative">
                         <div data-aos="fade-left" data-aos-duration="700" class="custom-work-step" style="top: -66px; left: -30px;">
@@ -183,9 +197,7 @@
                 </div>
                 <div class="custum-service-content">
                     <h1>Super-fast support</h1>
-                    <p class="custum-service-para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas
-                        totam, hic, tempore libero aliquid ducimus tempora esse facilis ratione consequatur officiis
-                        nihil dolorem error minus, dolor repellendus repellat perspiciatis saepe.</p>
+                    <p class="custum-service-para">We are here to assist you round the clock. Whether you have queries or need technical support, our team is always ready to help you with quick and effective solutions..</p>
                 </div>
             </div>
             <!-- Quality Skills -->
@@ -345,7 +357,7 @@
                                             </div>
                                         </ul>
                                     </div>
-                                    <a href="#" class="primary-btn">Explore More</a>
+                                    <a href="{{ url('/about') }}" class="primary-btn">Explore More</a>
                                 </div>
                             </div>
                         </div>
@@ -361,7 +373,7 @@
                                         alt="Planning">
                                 </div>
                                 <div class="col-lg-6">
-                                    <p>SEO strategies help you rank higher on search engines...</p>
+                                    <p>A well-structured growth plan fuels long-term business success...</p>
                                     <div class="tab-list">
                                         <ul>
                                             <div style="display: flex; align-items: center;">
@@ -372,7 +384,7 @@
                                                         d="M 26.980469 5.9902344 A 1.0001 1.0001 0 0 0 26.292969 6.2929688 L 11 21.585938 L 4.7070312 15.292969 A 1.0001 1.0001 0 1 0 3.2929688 16.707031 L 10.292969 23.707031 A 1.0001 1.0001 0 0 0 11.707031 23.707031 L 27.707031 7.7070312 A 1.0001 1.0001 0 0 0 26.980469 5.9902344 z">
                                                     </path>
                                                 </svg>
-                                                <li>User-Friendly Interface</li>
+                                                <li>Setting achievable business milestones<</li>
                                             </div>
                                             <div style="display: flex; align-items: center;">
                                                 <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="15"
@@ -382,7 +394,7 @@
                                                         d="M 26.980469 5.9902344 A 1.0001 1.0001 0 0 0 26.292969 6.2929688 L 11 21.585938 L 4.7070312 15.292969 A 1.0001 1.0001 0 1 0 3.2929688 16.707031 L 10.292969 23.707031 A 1.0001 1.0001 0 0 0 11.707031 23.707031 L 27.707031 7.7070312 A 1.0001 1.0001 0 0 0 26.980469 5.9902344 z">
                                                     </path>
                                                 </svg>
-                                                <li>Advanced reporting and analytics</li>
+                                                <li>Analyzing market demand</li>
                                             </div>
                                             <div style="display: flex; align-items: center;">
                                                 <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="15"
@@ -392,7 +404,7 @@
                                                         d="M 26.980469 5.9902344 A 1.0001 1.0001 0 0 0 26.292969 6.2929688 L 11 21.585938 L 4.7070312 15.292969 A 1.0001 1.0001 0 1 0 3.2929688 16.707031 L 10.292969 23.707031 A 1.0001 1.0001 0 0 0 11.707031 23.707031 L 27.707031 7.7070312 A 1.0001 1.0001 0 0 0 26.980469 5.9902344 z">
                                                     </path>
                                                 </svg>
-                                                <li>Customizable branding options</li>
+                                                <li>Budgeting and financial forecasting</li>
                                             </div>
                                             <div style="display: flex; align-items: center;">
                                                 <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="15"
@@ -402,11 +414,11 @@
                                                         d="M 26.980469 5.9902344 A 1.0001 1.0001 0 0 0 26.292969 6.2929688 L 11 21.585938 L 4.7070312 15.292969 A 1.0001 1.0001 0 1 0 3.2929688 16.707031 L 10.292969 23.707031 A 1.0001 1.0001 0 0 0 11.707031 23.707031 L 27.707031 7.7070312 A 1.0001 1.0001 0 0 0 26.980469 5.9902344 z">
                                                     </path>
                                                 </svg>
-                                                <li>Start your journey to success</li>
+                                                <li>Risk analysis and scalability<</li>
                                             </div>
                                         </ul>
                                     </div>
-                                    <a href="#" class="primary-btn">Explore More</a>
+                                    <a href="{{ url('/about') }}" class="primary-btn">Explore More</a>
                                 </div>
                             </div>
                         </div>
@@ -422,7 +434,7 @@
                                         alt="Analysis">
                                 </div>
                                 <div class="col-lg-6">
-                                    <p>SEO strategies help you rank higher on search engines...</p>
+                                    <p>Stay ahead of the competition with data-backed market insights...</p>
                                     <div class="tab-list">
                                         <ul>
                                             <div style="display: flex; align-items: center;">
@@ -433,7 +445,7 @@
                                                         d="M 26.980469 5.9902344 A 1.0001 1.0001 0 0 0 26.292969 6.2929688 L 11 21.585938 L 4.7070312 15.292969 A 1.0001 1.0001 0 1 0 3.2929688 16.707031 L 10.292969 23.707031 A 1.0001 1.0001 0 0 0 11.707031 23.707031 L 27.707031 7.7070312 A 1.0001 1.0001 0 0 0 26.980469 5.9902344 z">
                                                     </path>
                                                 </svg>
-                                                <li>User-Friendly Interface</li>
+                                                <li>>Analyzing competitor performance</li>
                                             </div>
                                             <div style="display: flex; align-items: center;">
                                                 <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="15"
@@ -443,7 +455,7 @@
                                                         d="M 26.980469 5.9902344 A 1.0001 1.0001 0 0 0 26.292969 6.2929688 L 11 21.585938 L 4.7070312 15.292969 A 1.0001 1.0001 0 1 0 3.2929688 16.707031 L 10.292969 23.707031 A 1.0001 1.0001 0 0 0 11.707031 23.707031 L 27.707031 7.7070312 A 1.0001 1.0001 0 0 0 26.980469 5.9902344 z">
                                                     </path>
                                                 </svg>
-                                                <li>Advanced reporting and analytics</li>
+                                                <li>Identifying industry trends</li>
                                             </div>
                                             <div style="display: flex; align-items: center;">
                                                 <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="15"
@@ -453,7 +465,7 @@
                                                         d="M 26.980469 5.9902344 A 1.0001 1.0001 0 0 0 26.292969 6.2929688 L 11 21.585938 L 4.7070312 15.292969 A 1.0001 1.0001 0 1 0 3.2929688 16.707031 L 10.292969 23.707031 A 1.0001 1.0001 0 0 0 11.707031 23.707031 L 27.707031 7.7070312 A 1.0001 1.0001 0 0 0 26.980469 5.9902344 z">
                                                     </path>
                                                 </svg>
-                                                <li>Customizable branding options</li>
+                                                <li>Customer behavior analysis</li>
                                             </div>
                                             <div style="display: flex; align-items: center;">
                                                 <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="15"
@@ -463,11 +475,11 @@
                                                         d="M 26.980469 5.9902344 A 1.0001 1.0001 0 0 0 26.292969 6.2929688 L 11 21.585938 L 4.7070312 15.292969 A 1.0001 1.0001 0 1 0 3.2929688 16.707031 L 10.292969 23.707031 A 1.0001 1.0001 0 0 0 11.707031 23.707031 L 27.707031 7.7070312 A 1.0001 1.0001 0 0 0 26.980469 5.9902344 z">
                                                     </path>
                                                 </svg>
-                                                <li>Start your journey to success</li>
+                                                <li>Performance tracking & reporting</li>
                                             </div>
                                         </ul>
                                     </div>
-                                    <a href="#" class="primary-btn">Explore More</a>
+                                    <a href="{{ url('/about') }}" class="primary-btn">Explore More</a>
                                 </div>
                             </div>
                         </div>
@@ -483,7 +495,7 @@
                                         alt="Strategy">
                                 </div>
                                 <div class="col-lg-6">
-                                    <p>SEO strategies help you rank higher on search engines...</p>
+                                    <p>Strong branding helps establish trust and recognition in your market...</p>
                                     <div class="tab-list">
                                         <ul>
                                             <div style="display: flex; align-items: center;">
@@ -494,7 +506,7 @@
                                                         d="M 26.980469 5.9902344 A 1.0001 1.0001 0 0 0 26.292969 6.2929688 L 11 21.585938 L 4.7070312 15.292969 A 1.0001 1.0001 0 1 0 3.2929688 16.707031 L 10.292969 23.707031 A 1.0001 1.0001 0 0 0 11.707031 23.707031 L 27.707031 7.7070312 A 1.0001 1.0001 0 0 0 26.980469 5.9902344 z">
                                                     </path>
                                                 </svg>
-                                                <li>User-Friendly Interface</li>
+                                                <li>Unique brand identity creation</li>
                                             </div>
                                             <div style="display: flex; align-items: center;">
                                                 <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="15"
@@ -504,7 +516,7 @@
                                                         d="M 26.980469 5.9902344 A 1.0001 1.0001 0 0 0 26.292969 6.2929688 L 11 21.585938 L 4.7070312 15.292969 A 1.0001 1.0001 0 1 0 3.2929688 16.707031 L 10.292969 23.707031 A 1.0001 1.0001 0 0 0 11.707031 23.707031 L 27.707031 7.7070312 A 1.0001 1.0001 0 0 0 26.980469 5.9902344 z">
                                                     </path>
                                                 </svg>
-                                                <li>Advanced reporting and analytics</li>
+                                                <li>Logo, color scheme & typography</li>
                                             </div>
                                             <div style="display: flex; align-items: center;">
                                                 <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="15"
@@ -514,7 +526,7 @@
                                                         d="M 26.980469 5.9902344 A 1.0001 1.0001 0 0 0 26.292969 6.2929688 L 11 21.585938 L 4.7070312 15.292969 A 1.0001 1.0001 0 1 0 3.2929688 16.707031 L 10.292969 23.707031 A 1.0001 1.0001 0 0 0 11.707031 23.707031 L 27.707031 7.7070312 A 1.0001 1.0001 0 0 0 26.980469 5.9902344 z">
                                                     </path>
                                                 </svg>
-                                                <li>Customizable branding options</li>
+                                                <li>Consistent messaging across platforms</li>
                                             </div>
                                             <div style="display: flex; align-items: center;">
                                                 <svg xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="15"
@@ -524,16 +536,18 @@
                                                         d="M 26.980469 5.9902344 A 1.0001 1.0001 0 0 0 26.292969 6.2929688 L 11 21.585938 L 4.7070312 15.292969 A 1.0001 1.0001 0 1 0 3.2929688 16.707031 L 10.292969 23.707031 A 1.0001 1.0001 0 0 0 11.707031 23.707031 L 27.707031 7.7070312 A 1.0001 1.0001 0 0 0 26.980469 5.9902344 z">
                                                     </path>
                                                 </svg>
-                                                <li>Start your journey to success</li>
+                                                <li>Emotional connection with the audience</li>
                                             </div>
                                         </ul>
                                     </div>
-                                    <a href="#" class="primary-btn">Explore More</a>
+                                    <a href="{{ url('/about') }}" class="primary-btn">Explore More</a>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </section>
+            </div>
+            </div>
             </div>
             <!-- Our process -->
             <!-- <section class="process-section">
@@ -571,29 +585,38 @@
                 </div>
             </section> -->
             <!-- Team Member -->
-            <div class="team-container-upper">
-                <span class="team-tag" data-aos="fade-left" data-aos-duration="1000" style="width:120px">Our TEAM</span>
-                <h2 class="team-heading">Experts SEO Marketing Team</h2>
-            </div>
-            <div class="team-container" id="team-container">
-                @foreach($teamMembers as $member)
-                <div class="team-card" data-aos="fade-up" data-aos-delay="0" data-aos-duration="1000">
-                    <img src="{{ asset($member->image) }}" alt="{{ $member->name }}" class="team-image" />
-                    <div class="team-info">
-                        <div class="team-header text-center">
-                            <h1 class="team-name text-center">{{ $member->name }}</h1>
+            <div class="text-center">
+                <div class="team-container-upper">
+                    <div class="custom-blog-container text-center mb-4">
+                        <div class="custom-blog-container text-center mb-4">
+                            <span class="custom-blog-badge" data-aos="fade-left" data-aos-duration="1000" style="width:120px; margin-top: 100px;">OUR TEAM</span>
+                            
                         </div>
-                        <p class="team-role text-center">{{ $member->role }}</p>
                     </div>
+                    <h2 class="team-heading mt-3">Experts SEO Marketing Team</h2>
                 </div>
-                @endforeach
-            </div>
+            
+                <div class="team-container d-flex flex-wrap justify-content-center gap-4" id="team-container">
+                    @foreach($teamMembers as $member)
+                    <div class="team-card text-center shadow p-4 rounded" data-aos="fade-up" data-aos-delay="0" data-aos-duration="1000" 
+                         style="width: 280px;">
+                        <img src="{{ asset($member->image) }}" alt="{{ $member->name }}" 
+                             class="team-image" 
+                             style="width: 100%; height: 280px; object-fit: cover;">
+                        <div class="team-info mt-3">
+                            <h3 class="team-name fw-bold">{{ $member->name }}</h3>
+                            <p class="team-role text-muted text-center">{{ $member->role }}</p>
+                        </div>
+                    </div>
+                    @endforeach
+                </div>
+                
             
 
                 
             </div>
             <!-- Customer Review -->
-            <div class="custom-testimonials-container">
+            {{-- <div class="custom-testimonials-container">
                 <span class="custom-testimonials-label" data-aos="fade-left" data-aos-duration="1000">
                     TESTIMONIALS
                 </span>
@@ -616,8 +639,8 @@
                         </button>
                     </div>
                 </div>
-            </div>
-            <div class="custom-carousel-container">
+            </div>  --}}
+            {{-- <div class="custom-carousel-container">
                 <button class="custom-carousel-btn custom-carousel-prev prevBtn" id=""><img class="customer-icon"
                         src="../images/left-icon.svg" alt=""></button>
                 <div class="custom-carousel-wrapper">
@@ -721,12 +744,12 @@
                             <p class="custom-card-text">
                                 Integer nunc viverra laoreet est the is porta pretium metus aliquam eget maecenas porta.
                             </p>
-                        </div>
+                        </div> --}}
                     </div>
-                </div>
+                {{-- </div>
                 <button class="custom-carousel-btn custom-carousel-next nextBtn" id=""><img class="customer-icon"
-                        src="../images/right-icon.svg" alt=""></button>
-            </div>
+                        src="../images/right-icon.svg" alt=""></button> --}}
+            
             <!-- Pricing -->
             {{-- <div class="pricing-header">
                 <span class="pricing-badge" data-aos="fade-left" data-aos-duration="1000">
@@ -904,7 +927,25 @@
                     <button class="pricing-button">Choose</button>
                 </div>
             </div> --}}
-            
+            <script>
+                document.addEventListener("DOMContentLoaded", function () {
+    let tabs = document.querySelectorAll(".tab-a");
+    let contents = document.querySelectorAll(".ht-tab-pane");
+
+    tabs.forEach((tab, index) => {
+        tab.addEventListener("click", function (event) {
+            event.preventDefault();
+
+            tabs.forEach(t => t.classList.remove("active"));
+            contents.forEach(c => c.classList.remove("tab-active"));
+
+            this.classList.add("active");
+            document.querySelector(this.getAttribute("href")).classList.add("tab-active");
+        });
+    });
+});
+
+            </script>
             <!-- Footer -->
             @include('include.footer')
 </html>

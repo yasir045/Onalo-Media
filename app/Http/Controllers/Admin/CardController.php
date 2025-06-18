@@ -51,6 +51,7 @@ class CardController extends Controller
             'description' => 'required',
             'image' => 'required|image|mimes:jpeg,png,jpg|max:2048',
             'category' => 'required|in:home,about,print,digital',
+             'link' => 'required',
         ]);
 
         // Upload Image
@@ -67,6 +68,7 @@ class CardController extends Controller
             'description' => $request->description,
             'image' => $imagePath,
             'category' => $request->category,
+            
         ]);
 
         return redirect()->route('admin.printmedia')->with('success', 'Card Added Successfully');
@@ -86,6 +88,7 @@ class CardController extends Controller
             'title' => 'required',
             'description' => 'required',
             'category' => 'required|in:print,digital,home,about',
+             'link' => 'required',
         ]);
 
         $card = Card::findOrFail($id);
@@ -107,6 +110,7 @@ class CardController extends Controller
         $card->title = $request->title;
         $card->description = $request->description;
         $card->category = $request->category;
+        $card->link = $request->link; 
         $card->save();
 
         return redirect()->route('admin.printmedia')->with('success', 'Card Updated Successfully');

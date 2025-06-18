@@ -1,85 +1,168 @@
-<div class="gradient-section" style="margin-top: 150px">
-    <h1 class="section-heading">Subscribe to stay connected with the latest online media marketing trends!</h1>
-    {{-- <div class="input-container">
-        <input type="text" placeholder="Your Web URL" class="input-field" />
-        <button class="analyze-button">
-            <p class="button-text-desktop">Analyze Website</p>
-            <p class="button-text-mobile">Analyze</p>
-            <svg xmlns="http://www.w3.org/2000/svg" class="button-icon" viewBox="0 0 20 20" fill="currentColor">
-                <path fill-rule="evenodd"
-                    d="M10.293 15.707a1 1 0 010-1.414L13.586 11H4a1 1 0 110-2h9.586l-3.293-3.293a1 1 0 111.414-1.414l5 5a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0z"
-                    clip-rule="evenodd" />
-            </svg>
-        </button>
-    </div> --}}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+        <!-- Purple footer-banner section -->
+       <div class="footer-banner">
+    <div class="footer-banner-content">
+        <div class="footer-banner-text">
+            <h2 class="text-center">
+                Are you ready to grow?<br>
+                let's talk about it.
+            </h2>
+            <div class="text-center mt-3">
+                <button class="specialist-btn" onclick="window.location.href='{{ url('/contact') }}'">
+                   Let's Get Started
+                </button>
+            </div>
+        </div>
+        <div class="footer-banner-image text-center">
+            <img src="{{ asset('images/handphone8.png') }}" alt="Subscribe Image">
+        </div>
+    </div>
 </div>
 
-<footer class="footer-container">
-    <div class="footer-section">
-        <div class="Logo-bg">
-            <img src="{{ asset('images/Logo.png') }}" alt="" style="width:; height:60px;">
-        </div>
-        <p class="footer-description">© 2025 Onalo Media | Elevating Creativity, Empowering Brands.</p>
-        <div class="social-icons">
-            @foreach(['t4.png', 't3.png', 't2.png', 't1.png'] as $icon)
-                <div><img src="{{ asset('images/' . $icon) }}" class="social-icon" alt=""></div>
-            @endforeach
-        </div>
-    </div>
-
-    <div class="footer-section">
-        <h1 class="footer-heading">Quick Links</h1>
-        <div class="quick-links">
-            @foreach([
-                ['Onalo Media About', url('/about')], 
-                ['Our Services', url('/services')], 
-                ['Our Blogs', url('/blog')], 
-                ['Career', url('/career')], 
-                ['Contact Us', url('/contact')]
-            ] as $link)
-                <div class="link-item">
-                    <img src="{{ asset('images/DbArrow.png') }}" class="link-icon" alt="">
-                    <a href="{{ $link[1] }}" class="link-text">{{ $link[0] }}</a>
+        
+        <!-- Footer section -->
+        <footer>
+            <div class="footer-content">
+                <!-- Company info -->
+                <div class="company-info">
+                    <div class="logo">
+                        <h2><img src="{{ asset('images/logo2.png') }}" alt="" style="height:50px;"></h2>
+                    </div>
+                    <p class="company-desc">Empowering Creativity, Elevating Brands – Your Vision, Our Innovation.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
                 </div>
-            @endforeach
-        </div>
-    </div>
+        
+                <!-- Quick Links -->
+                <div class="quick-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="{{ url('/') }}"><i class="fas fa-angle-right"></i> Home</a></li>
+                        <li><a href="{{ url('/about') }}"><i class="fas fa-angle-right"></i> About</a></li>
+                        <li><a href="{{ url('/services') }}"><i class="fas fa-angle-right"></i> Our Services</a></li>
+                        <li><a href="{{ url('/blog') }}"><i class="fas fa-angle-right"></i> Our Blogs</a></li>
+                        <li><a href="{{ url('/career') }}"><i class="fas fa-angle-right"></i> Careers</a></li>
+                        <li><a href="{{ url('/contact') }}"><i class="fas fa-angle-right"></i> Contact Us</a></li>
+                    </ul>
+                </div>
+        
+                <!-- Contact Us -->
+                <div class="contact-us">
+                    <h3>Contact Us</h3>
+                    <div class="contact-info">
+                        <p><i class="far fa-envelope"></i> <a href="mailto:info@onalomedia.com" style="text-decoration: none; color: inherit;">info@onalomedia.com</a></p>
+                        <p><i class="fas fa-phone-alt"></i> <a href="+212669882204" style="text-decoration: none; color: inherit;">+212 669 882 204</a></p>
+                        
+                        <p><i class="fas fa-location-dot"></i> Bab Essour IMM B NR 9, Al Azouzia, Marrakech, Morocco</p>
+                    </div>
+                    <form action="#" method="POST">
+                        @csrf
+                        <div class="newsletter">
+                            <input type="email" name="email" placeholder="Your Email Address" required>
+                            <button type="submit" class="submit-btn"><i class="fas fa-arrow-right"></i></button>
+                        </div>
+                        <div class="privacy-check">
+                            <input type="checkbox" id="privacy" required>
+                            <label for="privacy">I agree to the <a href="{{ url('/privacy-policy') }}">Privacy Policy</a>.</label>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        
+            <!-- Bottom bar -->
+            <div class="bottom-bar">
+                <p>© All Copyright 2025 by Onalo Media</p>
+                <div><center> <button id="back-to-up" class="back-to-up"><i class="fas fa-arrow-up"></i></button></center></div>
+                <div class="bottom-links">
+                    <a href="{{ url('/terms-&-conditions') }}">Terms & Conditions</a>
+                    <a href="{{ url('/cookies') }}">Cookies</a>
+                </div>
+            </div>
+        
+            <!-- Back to top button -->
+            <button id="back-to-top" class="back-to-top"><i class="fas fa-arrow-up"></i></button>
+        </footer>
+        
+      
+       
+        
+
+    <script>
+        // Back to top button functionality
+document.addEventListener('DOMContentLoaded', function() {
+    const backToTopButton = document.getElementById('back-to-top');
     
-
-    <div class="footer-section">
-        <h1 class="footer-heading">Contact Us</h1>
-        <div class="contact-item">
-            <img src="{{ asset('images/www.svg') }}" class="contact-icon" alt="">
-            <a href="mailto:info@example.com" class="contact-text">info@onalomedia.com</a>
-        </div>
-        <div class="contact-item">
-            <img src="{{ asset('images/phone.png') }}" class="contact-icon" alt="">
-            <a href="tel:+2086660112" class="contact-text">+1 316-712-4886</a>
-        </div>
-        <input type="text" class="contact-input" placeholder="Your Email Address">
-        <div class="checkbox-item">
-            <input type="checkbox" id="privacy-checkbox">
-            <label for="privacy-checkbox">I agree to the <span class="privacy-policy">Privacy Policy.</span></label>
-        </div>
-    </div>
-</footer>
-<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-<script>
-    AOS.init({
-        disable: false,
-        startEvent: 'DOMContentLoaded',
-        initClassName: 'aos-init',
-        animatedClassName: 'aos-animate',
-        useClassNames: false,
-        disableMutationObserver: false,
-        debounceDelay: 50,
-        throttleDelay: 99,
-        disable: function() {
-            return window.innerWidth < 768; // Disable AOS on devices smaller than 768px
-        },
+    // Show/hide button based on scroll position
+    window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 300) {
+            backToTopButton.style.display = 'flex';
+        } else {
+            backToTopButton.style.display = 'none';
+        }
     });
-</script>
+    
+    
+    // Scroll to top when clicked
+    backToTopButton.addEventListener('click', function() {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+    
+    // Initially hide the button
+    backToTopButton.style.display = 'none';
+});
 
-<script src="{{ asset('js/Home.js') }}"></script>
-<script src="{{ asset('js/sharedDynamicContent.js') }}"></script>
-<script src="{{ asset('js/navbar.js') }}"></script>
+document.addEventListener('DOMContentLoaded', function() {
+    const backToTopButton = document.getElementById('back-to-up');
+    
+    // Show/hide button based on scroll position
+    window.addEventListener('scroll', function() {
+        if (window.pageYOffset > 300) {
+            backToTopButton.style.display = 'flex';
+        } 
+    });
+    
+    
+    // Scroll to top when clicked
+    backToTopButton.addEventListener('click', function() {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+    
+  
+});
+
+
+
+    </script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            disable: false,
+            startEvent: 'DOMContentLoaded',
+            initClassName: 'aos-init',
+            animatedClassName: 'aos-animate',
+            useClassNames: false,
+            disableMutationObserver: false,
+            debounceDelay: 50,
+            throttleDelay: 99,
+            disable: function() {
+                return window.innerWidth < 768; // Disable AOS on devices smaller than 768px
+            },
+        });
+    </script>
+    
+    <script src="{{ asset('js/Home.js') }}"></script>
+    <script src="{{ asset('js/sharedDynamicContent.js') }}"></script>
+    <script src="{{ asset('js/navbar.js') }}"></script>
+    
+    

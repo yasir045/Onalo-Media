@@ -6,77 +6,178 @@
 
 .service-banner img {
     width: 100%;
-    height: 1200px; 
     background-repeat: no-repeat;
     background-size: cover;
-      object-fit: cover;
+    object-fit: cover;
 }
 
-.custom-container{
+/* Basic styling for modal */
+.modal {
+position: fixed;
+display: grid;
+place-items: center; /* Center both horizontally & vertically */
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background-color: rgba(0, 0, 0, 0.7);
+display: none;
+justify-content: center;
+align-items: center;
+}
+
+.modal-content {
+background-color: white;
+padding: 20px;
+width: 80%;
+max-width: 800px;
+border-radius: 8px;
+position: relative;
+overflow-y: auto;
+}
+
+.close-btn {
+position: absolute;
+top: 10px;
+right: 10px;
+font-size: 30px;
+cursor: pointer;
+}
+
+/* Container for the blog cards */
+.blog-container {
+display: flex;
+flex-wrap: wrap;
+
+gap: 20px;
+padding: 100px;
+}
+
+/* Styling for each individual blog card */
+.blog-card {
+width: 25%; /* Adjust the width to fit 3 cards per row */
+background-color: #fff;
+border-radius: 8px;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+overflow: hidden;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect for the card */
+.blog-card:hover {
+transform: translateY(-10px);
+box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Styling for the image inside the blog card */
+.blog-image {
+width: 100%;
+height: 200px; /* Fixed height */
+object-fit: cover; /* Ensures image doesn't get distorted */
+}
+
+/* Styling for the blog details section */
+.blog-details {
+padding: 15px;
+}
+
+/* Meta info section */
+.blog-meta {
+font-size: 14px;
+color: #777;
+margin-bottom: 10px;
+}
+
+/* Title styling */
+.blog-title {
+font-size: 18px;
+font-weight: bold;
+color: #333;
+margin-bottom: 10px;
+}
+
+/* Description text */
+.blog-description {
+font-size: 14px;
+color: #555;
+line-height: 1.6;
+}
+
+.image-section {
+display: flex;
+justify-content: center;
+align-items: center;
+padding: 20px;
+background-color: #f9f9f9;
+}
+
+.image-container {
+width: 100%;
+/* Adjust size as needed */
+overflow: hidden;
+border-radius: 10px;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.image-container img {
+width: 100%;
+height: auto;
+display: block;
+border-radius: 10px;
+}
+
+.pricing-button.active {
+background-color: #de6262;
+color: white;
+border: 2px solid maroon;
+}
+
+
+
+
+.custom-container {
     display: flex;
     gap: 10px;
     width: 100%;
     align-items: center;
 }
 
-.left-container{
+.left-container, .right-container {
     display: flex;
     flex-direction: column;
     gap: 5px;
     width: 50%;
 }
 
-.left-container h1{
+.left-container h1, .right-container h1 {
     font-size: 25px;
     font-weight: 600;
 }
 
-.left-container p{
-    font-weight: 400;
-    color: rgb(63, 62, 62);
-}
-
-.right-container{
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-    width: 50%;
-}
-
-.right-container h1{
-    font-size: 25px;
-    font-weight: 600;
-}
-
-.right-container p{
+.left-container p, .right-container p {
     font-weight: 400;
     color: rgb(63, 62, 62);
 }
 
 @media (max-width: 640px) {
-    .custom-container{
+    .custom-container {
         flex-direction: column;
         align-items: start;
     }
-    .left-container{
-        width: 100%;
-    }
-    .right-container{
+    .left-container, .right-container {
         width: 100%;
     }
 }
 
-.content-container{
+.content-container {
     margin-top: -20px;
 }
 
 .feature-container {
-    display: flex;
-    flex-wrap: wrap;
     gap: 20px;
-  }
-  
-  .feature-box {
+}
+
+.feature-box {
     display: flex;
     align-items: center;
     gap: 10px;
@@ -84,10 +185,10 @@
     padding: 10px 20px;
     border-radius: 100px;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-  }
-  
-  .feature-icon {
-    background-color: #000000; /* Dark blue shade */
+}
+
+.feature-icon {
+    background-color: maroon; /* Dark blue shade */
     color: white;
     border-radius: 50%;
     display: flex;
@@ -97,69 +198,65 @@
     height: 24px;
     font-size: 14px;
     flex-shrink: 0;
-  }
-  
-  .feature-box p {
+}
+
+.feature-box p {
     margin: 0;
     font-size: 14px;
     color: #333; /* Text color */
-  }
-  
-  @media (max-width:1024px) {
-    .feature-container{
-        width: 80%;
-    }
-  }
-
-.value-title{
-  margin: 0 auto;  
-  font-size: 40px;
 }
 
-/* Container for the entire progress card */
+@media (max-width: 1024px) {
+    .feature-container {
+        width: 80%;
+    }
+}
+
+.value-title {
+    margin: 0 auto;
+    font-size: 40px;
+}
+
+/* Progress card */
 .progress-card {
     background-color: #f9f9ff; /* Light purple/blue background */
     padding: 20px;
     border-radius: 12px;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-    width: 300px; /* Adjust width as needed */
-    width: 100%;
-  }
-  
-  /* Each progress item (individual row) */
-  .progress-items {
+    width: 100%; /* Ensures responsiveness */
+}
+
+.progress-items {
     margin-bottom: 20px;
     display: flex;
     flex-direction: column;
-  }
-  
-  /* Info row for title and percentage */
-  .progress-info {
+}
+
+.progress-info {
     display: flex;
     justify-content: space-between;
     font-size: 14px;
     color: #333;
     margin-bottom: 10px;
-  }
-  
-  /* Progress bar container */
-  .progress-bar {
+}
+
+.progress-bar {
     background-color: #eaeaea; /* Gray background for the bar */
     border-radius: 8px;
     height: 8px;
     width: 100%;
     overflow: hidden;
-  }
-  
-  /* Filled portion of the progress bar */
-  .progress-fill {
-    background-color: #ff6a00; /* Orange fill */
+}
+
+.progress-fill {
+    background-color: maroon; /* Orange fill */
     height: 100%;
     border-radius: 8px;
     transition: width 0.3s ease;
-  }
-  
-  .counter-section {
+}
+
+/* Counter section */
+.counter-section {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -168,67 +265,67 @@
     color: white;
     padding: 20px;
     margin-bottom: 100px;
-  }
+}
 
-  .counter-content{
+.counter-content {
     display: flex;
     flex-direction: row;
     padding-top: 30px;
     margin-bottom: -50px;
     text-align: left;
-  }
+}
 
-  .counter-heading{
+.counter-heading {
     display: flex;
     flex-direction: column;
     gap: 15px;
-  }
-  
-  .counter-badge {
+}
+
+.counter-badge {
     color: white;
     background: rgb(255 255 255 / 10%);
     width: 100px;
     padding: 0.25rem 0.75rem;
     border-radius: 9999px;
 }
-  
-  .counter-content h1 {
+
+.counter-content h1 {
     font-size: 2.5rem;
     width: 70%;
-  }
-  
-  .stats {
+}
+
+.stats {
     display: flex;
     justify-content: center;
     gap: 20px;
-  }
-  
-  .stat {
+}
+
+.stat {
     text-align: center;
-  }
-  
-  .stat h3 {
+}
+
+.stat h3 {
     font-size: 2rem;
     font-weight: 500;
-  }
-  
-  .stat p {
+}
+
+.stat p {
     font-size: 1rem;
     font-style: italic;
-  }
-  
-  .counter-image {
+}
+
+.counter-image {
     position: relative;
     top: 100px;
-  }
-  
-  .counter-image img {
+}
+
+.counter-image img {
     width: 100%;
     max-width: 800px;
     border-radius: 8px;
-  }
-  
-  .play-button {
+}
+
+.play-button {
     position: absolute;
     top: 50%;
     left: 50%;
@@ -241,111 +338,109 @@
     width: 50px;
     height: 50px;
     cursor: pointer;
-  }
+}
 
-  @media (max-width: 1024px) {
-    .counter-content{
-      flex-direction: column;
-      align-items: start;
-      gap: 30px;
+@media (max-width: 1024px) {
+    .counter-content {
+        flex-direction: column;
+        align-items: start;
+        gap: 30px;
     }
-  }
+}
 
-  @media (max-width: 500px) {
-    .stats{
-      flex-direction: column;
+@media (max-width: 500px) {
+    .stats {
+        flex-direction: column;
     }
-    .counter-heading h1{
-      font-size: 1.5rem;
-      width: 100%;
+    .counter-heading h1 {
+        font-size: 1.5rem;
+        width: 100%;
     }
-  }
+}
 
-  .skills-section {
+/* Skills section */
+.skills-section {
     text-align: center;
     padding: 50px 20px;
     background-color: #5b2323;
     position: relative;
     overflow: hidden;
     color: white;
-  }
-  
- .skills-badge{
+}
+
+.skills-badge {
     color: white;
     margin: 0 auto;
     background: rgb(255 255 255 / 10%);
     width: 160px;
     padding: 0.25rem 0.75rem;
     border-radius: 9999px;
- }
-  
-  .skills-section::before {
+}
+
+.skills-section::before,
+.skills-section::after {
     content: "";
     position: absolute;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.1), transparent);
+    border-radius: 50%;
+    z-index: 0;
+}
+
+.skills-section::before {
     top: -50px;
     left: -50px;
-    width: 300px;
-    height: 300px;
-    background: radial-gradient(circle, rgba(255, 255, 255, 0.1), transparent);
-    border-radius: 50%;
-    z-index: 0;
-  }
-  
-  .skills-section::after {
-    content: "";
-    position: absolute;
+}
+
+.skills-section::after {
     bottom: -50px;
     right: -50px;
-    width: 300px;
-    height: 300px;
-    background: radial-gradient(circle, rgba(255, 255, 255, 0.1), transparent);
-    border-radius: 50%;
-    z-index: 0;
-  }
-  
-  .skills-header {
+}
+
+.skills-header {
     position: relative;
     z-index: 1;
     margin-bottom: 40px;
-  }
-  
-  .skills-header span {
+}
+
+.skills-header span {
     display: block;
     font-size: 1rem;
     text-transform: uppercase;
     letter-spacing: 2px;
     margin-bottom: 10px;
     color: rgba(255, 255, 255, 0.6);
-  }
-  
-  .skills-header h2 {
+}
+
+.skills-header h2 {
     font-size: 2rem;
     font-weight: bold;
-  }
-  
-  .skills-grid {
+}
+
+.skills-grid {
     display: flex;
     justify-content: center;
     gap: 20px;
     flex-wrap: wrap;
     position: relative;
     z-index: 1;
-  }
-  
-  .skill-item {
+}
+
+.skill-item {
     text-align: center;
     width: 150px;
-  }
-  
-  .skill-item h3 {
+}
+
+.skill-item h3 {
     font-size: 2.5rem;
     font-weight: bold;
     margin-bottom: 10px;
-  }
-  
-  .skill-item p {
+}
+
+.skill-item p {
     font-size: 1rem;
     text-transform: uppercase;
     letter-spacing: 1px;
     color: rgba(255, 255, 255, 0.8);
-  }
+}

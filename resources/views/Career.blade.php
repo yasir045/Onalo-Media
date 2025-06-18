@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Career</title>
 <link rel="icon" href="{{ asset('images/Logo3.PNG') }}" type="image/png">
-    
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <!-- Styles -->
     <link rel="stylesheet" href="{{ asset('css/style.css') }}">
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
@@ -21,12 +21,13 @@
         
         <style>
             .btn {
-                background-color: #FF4500;
+                background-color: maroon;
                 border: none;
+                width: 200px
             }
             
             .btn:hover {
-                background-color: #FF6F61;
+                background-color: #660c03;
             }
     
             .shadow-lg {
@@ -44,6 +45,7 @@
                 height: 16px;
             }
         </style>
+        
 </head>
 
 <body>
@@ -51,26 +53,16 @@
    @include('include.header')
             <!-- Hero Section -->
             @if (session('success'))
-            <div class="alert alert-success fixed-top text-center" style="z-index: 9999; top: 20px; left: 50%; transform: translateX(-50%);">
+            <div id="success-alert" class="alert alert-success fixed-top text-center" style="z-index: 9999; top: 20px; left: 50%; transform: translateX(-50%); position: relative;">
+                <button type="button" class="close" style="position: absolute; top: 5px; right: 10px; border: none; background: transparent; font-size: 20px;" onclick="document.getElementById('success-alert').style.display='none'">✖</button>
                 {{ session('success') }}
             </div>
         @endif
         
-            <div class="containers">
-                <!-- Content -->
-                <div class="content">
-                    <div class="box">
-                        <p class="box-text">Onalo Media Expertise</p>
-
-                    </div>
-                    <h1 class="title">
-                        Discover Exciting<br>
-                        Career Opportunities<br>
-                        With Us!
-                    </h1>
-                    <p class="description">
-                        Looking for Talented Professionals to Join Our Growing Team at ONALO MEDIA
-                    </p>
+        
+        <div class="service-banner">
+            <img src="../images/onalo all banner-05.jpg" alt="" style="width:100%;">
+          </div>
                     {{-- <p class="highlighted-text" data-aos="fade-right" data-aos-duration="1000">Start Your Journey with us – Apply Now for Open Positions</p>
                     <div class="input-container" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="100">
                         <input type="text" placeholder="Your Web URL" class="url-input" />
@@ -87,8 +79,7 @@
                     </div> --}}
                 </div>
                 <!-- Navigation Buttons -->
-                <button class="prev"><img src="images/left-icon.svg" alt=""></button>
-                <button class="next"><img src="images/right-icon.svg" alt=""></button>
+                
             </div>
             <h1 class="text-center mt-5">Featured Jobs</h1>
           
@@ -96,64 +87,109 @@
            
 
 
-<div class="container py-5">
-    <div class="row justify-content-center">
-        <div class="col-12">
-            @foreach ($jobs as $job)
-            <div class="card d-flex flex-row align-items-center shadow-lg mb-4 rounded-3" style="background-color: white; max-width: 100%; width: 100%;">
-                
-                <!-- Employer Logo -->
-                <div class="employer-logo d-flex flex-column align-items-center justify-content-center">
-                    <img alt="Employer Logo" loading="lazy" width="50" height="50" decoding="async" style="background-color: maroon; margin-left:20px" src="{{ $job->employer_logo ?? 'default-logo.png' }}"/>
-                </div>
+            <div class="m-5">
+                <div class="row justify-content-center">
+                    <div class="col-12">
+                        @foreach ($jobs as $job)
+                        <div class="card d-flex flex-sm-column flex-lg-row align-items-sm-center align-items-lg-center shadow-lg mb-4 rounded-3 p-3" style="background-color: white; max-width: 100%; width: 100%;">
+                            
+                            <!-- Employer Logo -->
+                            <div class="employer-logo d-flex flex-column align-items-center justify-content-center me-lg-4 mb-sm-3 mb-lg-0"  data-bs-toggle="modal" data-bs-target="#applyModal{{ $job->id }}">
+                                <img alt="Employer Logo" loading="lazy" width="50" height="50" decoding="async" src="{{ $job->employer_logo ?? 'default-logo.png' }}"/>
+                            </div>
+            
+                            <!-- Job Information -->
+                            <div class="job-info w-100">
+                                <ul class="job-taglist list-unstyled mb-2 text-center text-lg-start">
+                                    <li><a class="fs-14 text-dark" href="/company/{{ $job->company }}">{{ $job->company }}</a></li>
+                                </ul>
+                                <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start mb-2">
+                                    <h3 class="fs-5 fw-semibold text-dark mb-0 me-5 text-center text-lg-start">
+                                        <a href="/job/{{ $job->id }}" class="text-decoration-none">{{ $job->title }}</a>
+                                    </h3>
+                                    
+            
+                                    <!-- Badges for Featured, Full-time, etc. -->
+                                    <div class="d-flex flex-wrap justify-content-center justify-content-lg-start mt-sm-2">
+                                        {{-- <span class="badge text-white pill me-2 mb-2" style="background-color: #8a2be2;">
+                                            <i class="bi bi-star me-1"></i> Featured
+                                        </span> --}}
+                                        <span class="badge text-white rounded-pill me-2 mb-2" style="background-color: #37c480;">
+                                            <i class="bi bi-clock me-1"></i> {{ strtoupper($job->job_type) }}
+                                        </span>
+                                        <span class="badge text-white rounded-pill me-2 mb-2" style="background-color: #d852c2;">
+                                            <i class="bi bi-person-lines-fill me-1"></i> New Position
+                                        </span>
+                                        <span class="badge text-white rounded-pill mb-2" style="background-color: #d67659;">
+                                            <i class="bi bi-person-check me-1"></i> 1 applicant
+                                        </span>
+                                        <span class="badge text-white rounded-pill mb-2" style="background-color: #32d8b4; margin-left: 10px;">
+                                            <i class="bi bi-person-check me-1"></i>
+                                            <a data-bs-toggle="modal"
+                                               href="#descModal{{ $job->id }}"
+                                               role="button"
+                                               class="text-white text-decoration-none">
+                                                View Job Details
+                                            </a>
+                                        </span>
+                                        
+                                        
+                                        <!-- Job Detail Toggle Button -->
 
-                <!-- Job Information -->
-                <div class="job-info ms-3">
-                    <ul class="job-taglist list-unstyled m-3">
-                        <li><a class="fs-14 text-dark" href="/company/{{ $job->company }}">{{ $job->company }}</a></li>
-                    </ul>
-                    <div class="d-flex align-items-center mb-2">
-                        <h3 class="fs-5 fw-semibold text-dark mb-0 me-5">
-                            <a href="/job/{{ $job->id }}" class="text-decoration-none">{{ $job->title }}</a>
-                        </h3>
 
-                        <!-- Badges for Featured, Full-time, etc. -->
-                        <span class="badge text-white pill me-3" style="background-color: #8a2be2; margin-bottom: 20px;">
-                            <i class="bi bi-star me-1"></i> Featured
-                        </span>
-                        <span class="badge text-white rounded-pill me-3" style="background-color: #37c480; margin-bottom: 20px;">
-                            <i class="bi bi-clock me-1"></i> {{ strtoupper($job->job_type) }}
-                        </span>
-                        <span class="badge text-white rounded-pill me-3" style="background-color: #d852c2; margin-bottom: 20px;">
-                            <i class="bi bi-person-lines-fill me-1"></i> New Position
-                        </span>
-                        <span class="badge text-white rounded-pill" style="background-color: #d67659; margin-bottom: 20px;">
-                            <i class="bi bi-person-check me-1"></i> 1 applicant
-                        </span>
-                    </div>
-                    <div class="job-desc-meta list-unstyled me-5" style="margin-left: 375px; margin-bottom: 30px;">
-                        <span class="fs-14 text-dark me-4"><i class="bi bi-geo-alt"></i> {{ $job->location }}</span>
-                        <span class="fs-14 text-dark me-4"><i class="bi bi-calendar"></i> {{ $job->created_at->format('Y-m-d') }}</span>
-                        <span class="fs-14 text-dark"><i class="bi bi-currency-dollar"></i> ${{ number_format($job->salary) }} / year</span>
-                    </div>
-                </div>
-
-                <!-- Job Action (Apply Now Button and Bookmark) -->
-                <div class="job-action ms-auto d-flex align-items-center justify-content-center">
-                    <button class="btn text-white py-2 px-4 rounded-3" data-bs-toggle="modal" data-bs-target="#applyModal{{ $job->id }}">
-                        Apply Now
-                    </button>
-                    
-                    <button class="add-to-bookmark border-0 d-flex justify-content-center align-items-center rounded-circle transition ms-3" style="width: 54px; height: 54px;">
-                        <i class="bi bi-bookmark"></i>
-                    </button>
-                </div>
+<!-- Job Detail Collapse Section -->
+<!-- Job Description Modal -->
+<div class="modal fade" id="descModal{{ $job->id }}" tabindex="-1" aria-labelledby="descModalLabel{{ $job->id }}" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="descModalLabel{{ $job->id }}">Job Description - {{ $job->title }}</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
             </div>
-            @endforeach
+            <div class="modal-body">
+                <p>{{ $job->description ?? 'No description available.' }}</p>
+            </div>
+            <div class="job-action d-flex align-items-center justify-content-center mb-5">
+                <a href="/job/{{ $job->id }}">
+    <button class="btn text-white py-2 px-4 rounded-5 w-lg-auto">
+        Apply Now
+    </button>
+</a>
+
+            </div>
         </div>
     </div>
 </div>
 
+                                    </div>
+                                </div>
+            
+                                <!-- Job Meta Info -->
+                                <div class="job-desc-meta list-unstyled d-flex flex-wrap justify-content-center">
+                                    <span class="fs-14 text-dark me-4"><i class="bi bi-geo-alt"></i> {{ $job->location }}</span>
+                                    <span class="fs-14 text-dark me-4"><i class="bi bi-calendar"></i> {{ $job->created_at->format('Y-m-d') }}</span>
+                                    {{-- <span class="fs-14 text-dark"><i class="bi bi-currency-dollar"></i> {{ number_format($job->salary) }} / Month</span> --}}
+                                </div>
+                                
+                            </div>
+                            
+            
+                            <!-- Job Action (Apply Now Button) -->
+                            <div class="job-action d-flex align-items-center justify-content-center justify-content-lg-end mt-sm-3 mt-lg-0">
+                                 <a href="/job/{{ $job->id }}">
+    <button class="btn text-white py-2 px-4 rounded-5 w-lg-auto">
+        Apply Now
+    </button>
+</a>
+
+                            </div>
+                            
+                        </div>
+                        @endforeach
+                    </div>
+                </div>
+            </div>
+            
 
             
             <!-- Modal for Apply Now -->

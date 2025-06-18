@@ -9,6 +9,6 @@ class Card extends Model
 {
     use HasFactory;
 
-    protected $fillable = ['title', 'description', 'image', 'category']; // Jo data fill ho sakta hai
+    protected $fillable = ['title', 'description', 'image', 'category' ,'link']; // Jo data fill ho sakta hai
 }
 

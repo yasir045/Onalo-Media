@@ -20,6 +20,7 @@ return new class extends Migration
         $table->string('location');
         $table->enum('job_type', ['FULL_TIME', 'PART_TIME', 'CONTRACT']);
         $table->string('employer_logo')->nullable();
+        $table->string('side_banner_image')->nullable();
         $table->timestamps();
     });
 }

@@ -50,7 +50,7 @@ class TeamController extends Controller
 
 public function Digitalmedia()
 {
-    $cards = Card::where('category', 'print')->get();
+    $cards = Card::where('category', 'digital')->get();
     $teamMembers = Team::all(); // Fetching team members
 
     return view('/digitalmedia', compact('cards','teamMembers')); 

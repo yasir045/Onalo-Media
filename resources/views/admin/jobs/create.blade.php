@@ -40,9 +40,16 @@
         </div>
 
         <div class="mb-3">
-            <label for="employer_logo" class="form-label">Employer Logo:</label>
-            <input type="file" name="employer_logo" id="employer_logo" class="form-control" accept="image/*">
-        </div>
+    <label for="employer_logo" class="form-label">Employer Logo:</label>
+    <input type="file" name="employer_logo" id="employer_logo" class="form-control" accept="image/*">
+   
+</div>
+
+<div class="mb-3">
+    <label for="side_banner_image" class="form-label">Side Banner Image:</label>
+    <input type="file" name="side_banner_image" id="side_banner_image" class="form-control" accept="image/*" required>
+   
+</div>
 
         <button type="submit" class="btn btn-primary">Save Job</button>
     </form>

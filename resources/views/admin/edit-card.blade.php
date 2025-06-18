@@ -27,6 +27,11 @@
         </select>
     </div>
 
+    <div class="mb-3">
+    <label for="link" class="form-label">Page Link</label>
+    <input name="link" class="form-control" id="link" value="{{ old('link', $card->link) }}">
+</div>
+
     <button type="submit" class="btn btn-primary">Update Card</button>
 </form>
 

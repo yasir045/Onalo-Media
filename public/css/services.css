@@ -6,7 +6,7 @@
 
 .service-banner img {
   width: 100%;
-  height: 800px;
+  
   background-repeat: no-repeat;
   background-size: cover;
   object-fit: cover;
@@ -272,7 +272,7 @@
 }
 
 .partner-card {
-  background-color: #3e1f1f;
+  background-color: white;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -290,8 +290,8 @@
 }
 
 .partner-card img {
-  max-width: 150px;
-  max-height: 50px;
+  max-width: 100%;
+  max-height: 100%;
   object-fit: contain;
 }
 
@@ -604,17 +604,9 @@
   display: block;
 }
 
-.row {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-}
 
-@media (max-width:786px) {
-  .row {
-    flex-wrap: wrap;
-  }
-}
+
+
 
 .col-lg-6 {
   flex: 1;
@@ -640,13 +632,13 @@
 .primary-btn {
   display: inline-block;
   padding: 10px 15px;
-  background: #ff6600;
+  background: maroon;
   color: white;
   text-decoration: none;
   border-radius: 5px;
   margin-top: 10px;
   transition: 0.3s;
-  background: #ff6600;
+
   color: white;
   border-radius: 60px;
   padding: 16px;
@@ -722,7 +714,7 @@
 }
 
 /* Responsive: Wrap steps at md and below */
-@media (max-width: 768px) {
+@media (max-width: 1299px) {
   .custom-work-steps {
     flex-direction: row;
     flex-wrap: wrap;
@@ -803,7 +795,7 @@
 .all-services li:hover,
 .all-services .active {
   background-color: #f3f3f3;
-  color: #ff6600;
+  color: maroon;
   font-weight: bold;
 }
 
@@ -847,6 +839,7 @@
   font-size: 16px;
   transition: all 0.3s ease;
 }
+
 
 .contact-btn:hover {
   filter: brightness(0.9);
@@ -934,7 +927,7 @@ summary::marker {
 }
 
 summary:focus{
-  color: orangered;
+  color: maroon;
 }
 
 .icon {
@@ -1037,7 +1030,7 @@ details p {
 
 .features-list li::before {
   content: "✔";
-  color: #ff6600;
+  color: maroon;
   font-weight: bold;
 }
 

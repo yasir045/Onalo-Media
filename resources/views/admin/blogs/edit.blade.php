@@ -29,7 +29,7 @@
         <label>Published Date</label>
         <input type="date" name="published_at" class="form-control" value="{{ old('published_at', $blog->published_at ? \Carbon\Carbon::parse($blog->published_at)->format('Y-m-d') : '') }}">
     </div>
-    <button type="submit" class="btn btn-success">Update Blog</button>
+    <button type="submit" class="btn btn-success text-light">Update Blog</button>
 </form>
 
 @include('admin.footer')

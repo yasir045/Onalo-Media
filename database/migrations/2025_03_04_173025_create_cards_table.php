@@ -17,7 +17,9 @@ return new class extends Migration
         $table->text('description');
         $table->string('image');
         $table->enum('category', ['print', 'digital','home','about']); // Categories ke liye print aur digital
+         $table->string('link')->nullable();
         $table->timestamps();
+
     });
 }
 

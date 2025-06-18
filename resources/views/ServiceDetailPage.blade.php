@@ -6,17 +6,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Services</title>
 <link rel="icon" href="{{ asset('images/Logo3.PNG') }}" type="image/png">
-
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <!-- Styles -->
     <link rel="stylesheet" href="{{ asset('css/style.css') }}">
     <link rel="stylesheet" href="{{ asset('css/services.css') }}">
-</head>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
 
+    <!-- Scripts -->
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</head>
 <body>
    @include('include.header')
-            <div class="service-banner">
-                <img src="../images/Digital-media-onalo.png" alt="">
-            </div>
+   <div class="service-banner">
+    <img src="../images/onalo all banner-13.jpg" alt="" style="width:100%;">
+  </div>
             <!-- <main class="site-main service-single">
                 <section class="custom-sec-padding">
                     <div class="container">
@@ -117,19 +124,22 @@
                                 <div class="all-services">
                                     <h3>All Services</h3>
                                     <ul>
-                                        <li class="active">ONALO MEDIA Marketing →</li>
-                                        <li>Content Marketing →</li>
-                                        <li>Digital Marketing →</li>
-                                        <li>Email Marketing →</li>
-                                        <li>Marketing Strategy →</li>
-                                        <li>Market Analysis →</li>
-                                    </ul>
+    <li class="active"><a href="/services-SMM" style="text-decoration: none; color: inherit;">Social Media Marketing →</a></li>
+    <li><a href="/services-SEO" style="text-decoration: none; color: inherit;">SEO (Search Engine Optimization) →</a></li>
+    <li><a href="/services-PPCA" style="text-decoration: none; color: inherit;">PPC Advertising (Pay-Per-Click) →</a></li>
+    <li><a href="/services-Content-Marketing" style="text-decoration: none; color: inherit;">Content Marketing →</a></li>
+    <li><a href="/services-PAS" style="text-decoration: none; color: inherit;">Print Advetising Solution →</a></li>
+    <li><a href="/services-CPB" style="text-decoration: none; color: inherit;">Corporate Printing & Branding →</a></li>
+    <li><a href="/services-MNA" style="text-decoration: none; color: inherit;">Magazine & Newspaper Ads →</a></li>
+    <li><a href="/services-PMP" style="text-decoration: none; color: inherit;">Packaging & Merchandise Printing →</a></li>
+</ul>
+
                                 </div>
 
                                 <div class="contact-box">
                                     <h3>Contact us for help</h3>
                                     <p>Get in touch and let us know how we can help touch as soon as possible.</p>
-                                    <button class="contact-btn">Work With Us →</button>
+                                    <button class="contact-btn"><a class="contact-btn" href="{{ url('/contact') }}" style="text-decoration: none">Work With Us →</a></button>
                                     <img class="contact-img"
                                         src="	https://seoland.themeht.com/wp-content/uploads/2024/04/contact-bg.png"
                                         alt="Help Image">
@@ -141,7 +151,7 @@
                                 <article class="service-item">
 
                                     <div class="post-thumbnail">
-                                        <img src="https://seoland.themeht.com/wp-content/uploads/2024/04/01.png"
+                                        <img src="images/marketing gif.gif"
                                             alt="SEO Service">
                                     </div>
 
@@ -244,63 +254,9 @@
         </div>
     </div>
     <!-- Footer -->
-    <footer class="footer-container">
-        <div class="footer-section">
-            <h1 class="footer-logo">Onalo Media</h1>
-            <p class="footer-description">Phasellus ultricies aliquam volutpat ullamcorper laoreet neque, a
-                lacinia curabitur lacinia mollis</p>
-            <div class="social-icons">
-                <div><img src="../images/t4.png" class="social-icon" alt=""></div>
-                <div><img src="../images/t3.png" class="social-icon" alt=""></div>
-                <div><img src="../images/t2.png" class="social-icon" alt=""></div>
-                <div><img src="../images/t1.png" class="social-icon" alt=""></div>
-            </div>
-        </div>
-        <div class="footer-section">
-            <h1 class="footer-heading">Quick Links</h1>
-            <div class="quick-links">
-                <div class="link-item">
-                    <img src="../images/DbArrow.png" class="link-icon" alt="">
-                    <a href="" class="link-text">Onalo Media About</a>
-                </div>
-                <div class="link-item">
-                    <img src="../images/DbArrow.png" class="link-icon" alt="">
-                    <a href="" class="link-text">Our Services</a>
-                </div>
-                <div class="link-item">
-                    <img src="../images/DbArrow.png" class="link-icon" alt="">
-                    <a href="" class="link-text">Our Blogs</a>
-                </div>
-                <div class="link-item">
-                    <img src="../images/DbArrow.png" class="link-icon" alt="">
-                    <a href="" class="link-text">FAQ’S</a>
-                </div>
-                <div class="link-item">
-                    <img src="../images/DbArrow.png" class="link-icon" alt="">
-                    <a href="" class="link-text">Contact Us</a>
-                </div>
-            </div>
-        </div>
-        <div class="footer-section">
-            <h1 class="footer-heading">Contact Us</h1>
-            <div class="contact-item">
-                <img src="../images/www.svg" class="contact-icon" alt="">
-                <a href="" class="contact-text">info@example.com</a>
-            </div>
-            <div class="contact-item">
-                <img src="../images/phone.png" class="contact-icon" alt="">
-                <a href="" class="contact-text">+208-666-0112</a>
-            </div>
-            <input type="text" class="contact-input" placeholder="Your Email Address">
-            <div class="checkbox-item">
-                <input type="checkbox" id="privacy-checkbox">
-                <label for="privacy-checkbox">I agree to the <span class="privacy-policy">Privacy
-                        Policy.</span></label>
-            </div>
-        </div>
-    </footer>
-    <script src="../navbar.js"></script>
-</body>
+    @include('include.footer')
+    
+
 <script>
     document.addEventListener("DOMContentLoaded", function () {
         const rightContent = document.querySelector(".content-left");
@@ -358,4 +314,3 @@
 
 </script>
 
-</html>

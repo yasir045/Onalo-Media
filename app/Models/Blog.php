@@ -10,4 +10,10 @@ class Blog extends Model
     use HasFactory;
 
     protected $fillable = ['title', 'author', 'description', 'image', 'published_at'];
+
+    public function comments()
+{
+    return $this->hasMany(Comment::class, 'blog_id');
+}
+
 }

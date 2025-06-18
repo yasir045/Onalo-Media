@@ -35,10 +35,10 @@ class JobApplicationController extends Controller
         ]);
 
         // Send email notification to admin (optional)
-        Mail::raw("New job application received for Job ID: {$request->job_id}.", function ($message) {
-            $message->to('admin@example.com')
-                    ->subject('New Job Application');
-        });
+        // Mail::raw("New job application received for Job ID: {$request->job_id}.", function ($message) {
+        //     $message->to('admin@example.com')
+        //             ->subject('New Job Application');
+        // });
 
         return back()->with('success', 'Your application has been submitted successfully!');
     }

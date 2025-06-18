@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 use App\Models\Blog;
+use App\Models\Comment;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 
@@ -46,6 +47,22 @@ class DashboardController extends Controller
     {
         return view('admin.blogs.create');
     }
+
+    public function show($id) {
+        $blog = Blog::with('comments')->findOrFail($id);
+        
+        return view('admin.blogs.show', compact('blog'));
+    }
+
+    public function delete($id)
+{
+    $comment = Comment::findOrFail($id);
+    $comment->delete();
+
+    return back()->with('success', 'Comment deleted successfully!');
+}
+
+    
 
     public function store(Request $request)
     {

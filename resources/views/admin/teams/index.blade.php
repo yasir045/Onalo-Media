@@ -1,6 +1,6 @@
-<link rel="stylesheet" href="{{ asset('css/style.css') }}">
-@include('admin.header')
 
+@include('admin.header')
+<link rel="stylesheet" href="{{ asset('css/style.css') }}">
 <h2 class="text-center">Add New Member</h2>
 <a href="{{ route('teams.create') }}" class="btn btn-success text-light" style="margin-left: 100px; margin-right:100px;">Add New Team Member</a>
 

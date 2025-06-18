@@ -8,6 +8,7 @@ use App\Http\Controllers\Admin\ContactController;
 use App\Http\Controllers\MessageController;
 use App\Http\Controllers\JobApplicationController;
 use App\Http\Controllers\Admin\JobController;
+use App\Http\Controllers\CommentController;
 use App\Http\Controllers\TeamController;
 use Illuminate\Support\Facades\Route;
 
@@ -18,33 +19,81 @@ Route::get('/', function () {
 });
 
 Route::get('/about', function () {
-    return view('About-us');
+    return view('about-us');
 });
 
 Route::get('/blog', function () {
-    return view('Blog');
+    return view('blog');
 });
 
 Route::get('/career', function () {
-    return view('Career');
+    return view('career');
 });
 
+Route::get('/job/{id}', [JobController::class, 'detail'])->name('job.detail');
+
+
+Route::get('/privacy-policy', function () {
+    return view('privacy-policy');
+});
+
+Route::get('/cookies', function () {
+    return view('cookies');
+});
+
+
 Route::get('/contact', function () {
-    return view('ContactUs');
+    return view('contactus');
+});
+
+Route::get('/terms-&-conditions', function () {
+    return view('terms-conditions');
 });
 
 Route::get('/printmedia', function () {
-    return view('PrintMedia');
+    return view('printmedia');
 });
 
 Route::get('/digitalmedia', function () {
-    return view('DigitalMedia');
+    return view('digitalmedia');
 });
 
 Route::get('/services', function () {
-    return view('ServiceDetailPage');
+    return view('servicedetailPage');
 })->name('services');
 
+Route::get('/services-SMM', function () {
+    return view('smm');
+})->name('smm');
+
+Route::get('/services-SEO', function () {
+    return view('seo');
+})->name('seo');
+
+
+Route::get('/services-PPCA', function () {
+    return view('ppca');
+})->name('ppca');
+
+Route::get('/services-Content-Marketing', function () {
+    return view('cm');
+})->name('cm');
+
+Route::get('/services-PAS', function () {
+    return view('pas');
+})->name('pas');
+
+Route::get('/services-CPB', function () {
+    return view('cpb');
+})->name('cpb');
+
+Route::get('/services-MNA', function () {
+    return view('mna');
+})->name('mna');
+
+Route::get('/services-PMP', function () {
+    return view('pmp');
+})->name('pmp');
 
 // Authentication Routes
 Route::get('/register', [AuthController::class, 'showRegister'])->name('register');
@@ -60,9 +109,12 @@ Route::get('/logout', [AuthController::class, 'logout'])->name('logout')->middle
 
 Route::get('/admin', [DashboardController::class, 'index'])
     ->name('admin.dashboard')
-    ->middleware('auth'); // Ensure this middleware is applied
+    ->middleware('auth');
 
-
+    Route::get('/get-blog/{id}', function ($id) {
+        $blog = \App\Models\Blog::find($id);
+        return response()->json($blog);
+    });
     
     
     Route::get('user', [DashboardController::class, 'user'])->name('admin.user');
@@ -71,11 +123,13 @@ Route::get('/admin', [DashboardController::class, 'index'])
     
         Route::get('admin/blogs', [DashboardController::class, 'blog'])->name('admin.blogs.blog');
         Route::get('admin/blogs/create', [DashboardController::class, 'create'])->name('admin.blogs.create');
+        Route::get('/admin/blogs/{id}', [DashboardController::class, 'show'])->name('admin.blogs.show');
         Route::post('admin/blogs/create', [DashboardController::class, 'store'])->name('admin.blogs.store');
         Route::get('admin/blogs/edit/{blog}', [DashboardController::class, 'edit'])->name('admin.blogs.edit');
         Route::put('admin/blogs/{blog}/update', [DashboardController::class, 'update'])->name('admin.blogs.update');
         Route::delete('admin/blogs/{blog}', [DashboardController::class, 'destroy'])->name('admin.blogs.destroy');
- 
+        Route::delete('/comments/{id}', [DashboardController::class, 'delete'])->name('comments.delete');
+
     
 
     // Route to display all blogs
@@ -122,7 +176,7 @@ Route::middleware(['auth'])->group(function () {
 
 Route::get('/contact', [MessageController::class, 'create']); // For showing the form
 Route::post('/contact', [MessageController::class, 'store']); // For form submission
-Route::post('/home', [MessageController::class, 'store'])->name('home.contact');
+Route::post('/', [MessageController::class, 'store'])->name('home.contact');
 Route::get('/admin/messages', [MessageController::class, 'index'])->name('admin.messages')->middleware('auth');
 Route::post('/admin/messages/{message}/reply', [MessageController::class, 'reply'])->middleware('auth');
 Route::get('/admin', [MessageController::class, 'showDashboard'])->name('admin.dashboard');
@@ -130,7 +184,7 @@ Route::delete('/admin/messages/{message}', [MessageController::class, 'destroy']
 
 
 
-Route::get('/', [TeamController::class, 'home'])->name('/');
+Route::get('/', [TeamController::class, 'home'])->name('/home');
 Route::get('/about', [TeamController::class, 'about'])->name('about');
 Route::get('/printmedia', [TeamController::class, 'printmedia'])->name('printmedia');
 Route::get('/digitalmedia', [TeamController::class, 'digitalmedia'])->name('digitalmedia');
@@ -156,3 +210,8 @@ Route::get('/career', [JobController::class, 'show'])->name('jobs.show');
 Route::post('/career', [JobApplicationController::class, 'store'])->name('apply.job');
 Route::get('/admin/applications', [JobApplicationController::class, 'index'])->name('jobs.applications')->middleware('auth');
 Route::delete('applications/{id}', [JobApplicationController::class, 'destroy'])->name('applications.destroy');
+
+
+Route::post('/blog/{id}/comment', [CommentController::class, 'store'])->name('comments.store');
+Route::get('/blogs/{id}', [CommentController::class, 'show'])->name('blogs.show');
+Route::get('/admin/comments', [CommentController::class, 'index'])->name('admin.comments');

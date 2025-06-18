@@ -123,6 +123,14 @@
                         </svg> Messages
                     </a>
                 </li>
+
+                <li class="nav-item">
+                    <a class="nav-link text-light" href="{{ route('admin.comments') }}">
+                        <svg class="nav-icon text-light">
+                            <use xlink:href="{{ asset('adminimages/free.svg#cil-chat-bubble') }}" style="fill: white;"></use>
+                        </svg> Comments
+                    </a>
+                </li>
         
                 <li class="nav-item">
                     <a class="nav-link text-light" href="{{ route('teams.index') }}">
@@ -143,7 +151,7 @@
                 <li class="nav-item">
                     <a class="nav-link text-light" href="{{ route('jobs.applications') }}">
                         <svg class="nav-icon text-light">
-                            <use xlink:href="{{ asset('adminimages/free.svg#cil-notes') }}" style="fill: white;"></use>
+                            <use xlink:href="{{ asset('adminimages/free.svg#cil-paper-plane') }}" style="fill: white;"></use>
                         </svg> Job Applications
                     </a>
                 </li>
@@ -190,22 +198,7 @@
                   <ul class="header-nav d-none d-lg-flex">
                       <li class="nav-item"><a class="nav-link" href="{{ route('admin.dashboard') }}">Dashboard</a></li>
                   </ul>
-                  <ul class="header-nav ms-auto">
-                      <li class="nav-item">
-                          <a class="nav-link" href="#">
-                              <svg class="icon icon-lg">
-                                  <use xlink:href="{{ asset('adminimages/free.svg#cil-bell') }}"></use>
-                              </svg>
-                          </a>
-                      </li>
-                      <li class="nav-item">
-                          <a class="nav-link" href="#">
-                              <svg class="icon icon-lg">
-                                  <use xlink:href="{{ asset('adminimages/free.svg#cil-envelope-open') }}"></use>
-                              </svg>
-                          </a>
-                      </li>
-                  </ul>
+                 
                   <ul class="header-nav">
                       <li class="nav-item py-1">
                           <div class="vr h-100 mx-2 text-body text-opacity-75"></div>

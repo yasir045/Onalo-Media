@@ -1,41 +1,61 @@
-// Hero image slider
-
-// Array of background images
-const images = [
-  "./images/onalo banner 3.png",
-  './images/print media onalo.png',
-  './images/Digital media onalo.png',
+// Array of background images and corresponding titles
+const slides = [
+  {
+    image: "./images/onalo banner 3.png",
+    title: "Powerful Digital<br> Solutions to Engage & <br>Convert Audiences",
+    description: "Our dedicated team of digital strategists is committed to creating impactful campaigns that boost your online presence.",
+  },
+  {
+   
+      image: "./images/print media onalo.png",
+      title: "Captivating Print <br>Designs for Maximum <br>Impact & Visibility",
+      description: "Our expert team blends creativity and strategy to craft visually stunning print designs that reinforce your brand identity and engage your audience effectively.",
+   
+  },
+  {
+    image: "./images/Digital media onalo.png",
+    title: "Elevate Your<br> Brand with Our <br>Strategic Marketing Services",
+    description: "Our dedicated team of designers is committed to crafting high-quality print materials that enhance your brand’s visibility.",
+  },
 ];
 
-// Track the current index of the image
+// Track the current index of the slide
 let currentIndex = 0;
 
 // Select necessary DOM elements
-const container = document.querySelector('.containers');
-const content = document.querySelector('.content');
-const nextButton = document.querySelector('.next');
-const prevButton = document.querySelector('.prev');
+const container = document.querySelector(".containers");
+const content = document.querySelector(".content");
+const titleElement = document.querySelector(".title");
+const descriptionElement = document.querySelector(".description"); // Select description element
+const nextButton = document.querySelector(".next");
+const prevButton = document.querySelector(".prev");
 
-// Function to update the background image and animate content
+// Function to update the background image, title, and description
 function updateSlide(index) {
-  if (index === 0) {
-    // For the initial load, skip fade-out delay
-    container.style.backgroundImage = `url('${images[index]}')`;
-    content.style.opacity = '1';
-  } else {
-    // Fade out content
-    content.style.opacity = '0';
+  content.style.opacity = "0"; // Fade out content
 
-    // Wait for the fade-out animation to complete
-    setTimeout(() => {
-      // Update background image
-      container.style.backgroundImage = `url('${images[index]}')`;
+  setTimeout(() => {
+    container.style.backgroundImage = `url('${slides[index].image}')`;
+    titleElement.innerHTML = slides[index].title; // Update title
+    descriptionElement.innerHTML = slides[index].description || ""; // Update description
 
-      // Fade in content
-      content.style.opacity = '1';
-    }, 1000); // Match the duration with CSS transition time
-  }
+    content.style.opacity = "1"; // Fade in content
+  }); // Matches the CSS transition time
 }
+
+// Load the initial slide
+updateSlide(currentIndex);
+
+// Event listeners for navigation buttons
+nextButton.addEventListener("click", () => {
+  currentIndex = (currentIndex + 1) % slides.length; // Loop forward
+  updateSlide(currentIndex);
+});
+
+prevButton.addEventListener("click", () => {
+  currentIndex = (currentIndex - 1 + slides.length) % slides.length; // Loop backward
+  updateSlide(currentIndex);
+});
 
 // Go to the next slide
 function nextSlide() {
@@ -167,3 +187,4 @@ document.getElementById("digital-media-btn").addEventListener("click", () => {
 document.getElementById("print-media-btn").addEventListener("click", () => {
   updateCardContent(printMediaContent);
 });
+

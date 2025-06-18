@@ -17,5 +17,6 @@ class Job extends Model
         'location',
         'job_type',
         'employer_logo',
+        'side_banner_image',
     ];
 }

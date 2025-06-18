@@ -16,17 +16,17 @@
     <tbody>
         @foreach($blogs as $blog)
         <tr>
-            <td>{{ $blog->title }}</td>
+            <td>{{ Str::limit($blog->title, 10) }}</td>
             <td>{{ $blog->author }}</td>
-            <td>{{ Str::limit($blog->description, 50) }}</td>
-            <td><img src="{{ asset($blog->image) }}" width="80"></td>
-
+            <td>{{ Str::limit($blog->description, 10) }}</td>
+            <td><img src="{{ asset($blog->image) }}" width="50"></td>
             <td>{{ $blog->published_at }}</td>
             <td>
-                <a href="{{ route('admin.blogs.edit', $blog->id) }}" class="btn btn-warning btn-sm">Edit</a>
+                <a href="{{ route('admin.blogs.show', $blog->id) }}" class="btn btn-info btn-sm text-light">View</a>
+                <a href="{{ route('admin.blogs.edit', $blog->id) }}" class="btn btn-warning btn-sm text-light">Edit</a>
                 <form action="{{ route('admin.blogs.destroy', $blog->id) }}" method="POST" style="display:inline;">
                     @csrf @method('DELETE')
-                    <button type="submit" class="btn btn-danger btn-sm" onclick="return confirm('Are you sure?')">Del</button>
+                    <button type="submit" class="btn btn-danger btn-sm text-light" onclick="return confirm('Are you sure?')">Del</button>
                 </form>
             </td>
         </tr>

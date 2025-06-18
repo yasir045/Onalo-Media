@@ -8,7 +8,7 @@
     
     <!-- Styles -->
     <link rel="stylesheet" href="{{ asset('css/style.css') }}">
-    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
@@ -17,100 +17,7 @@
     <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
         crossorigin="anonymous"></script>
-        <style>
-            /* Basic styling for modal */
-      .modal {
-          position: fixed;
-          top: 0;
-          left: 0;
-          width: 100%;
-          height: 100%;
-          background-color: rgba(0, 0, 0, 0.7);
-          display: none;
-          justify-content: center;
-          align-items: center;
-      }
       
-      .modal-content {
-          background-color: white;
-          padding: 20px;
-          width: 80%;
-          max-width: 800px;
-          border-radius: 8px;
-          position: relative;
-          overflow-y: auto;
-      }
-      
-      .close-btn {
-          position: absolute;
-          top: 10px;
-          right: 10px;
-          font-size: 30px;
-          cursor: pointer;
-      }
-      
-      /* Container for the blog cards */
-.blog-container {
-    display: flex;
-    flex-wrap: wrap;
-    
-    gap: 20px;
-    padding: 100px;
-}
-
-/* Styling for each individual blog card */
-.blog-card {
-    width: 25%; /* Adjust the width to fit 3 cards per row */
-    background-color: #fff;
-    border-radius: 8px;
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-    overflow: hidden;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-/* Hover effect for the card */
-.blog-card:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
-}
-
-/* Styling for the image inside the blog card */
-.blog-image {
-    width: 100%;
-    height: 200px; /* Fixed height */
-    object-fit: cover; /* Ensures image doesn't get distorted */
-}
-
-/* Styling for the blog details section */
-.blog-details {
-    padding: 15px;
-}
-
-/* Meta info section */
-.blog-meta {
-    font-size: 14px;
-    color: #777;
-    margin-bottom: 10px;
-}
-
-/* Title styling */
-.blog-title {
-    font-size: 18px;
-    font-weight: bold;
-    color: #333;
-    margin-bottom: 10px;
-}
-
-/* Description text */
-.blog-description {
-    font-size: 14px;
-    color: #555;
-    line-height: 1.6;
-}
-
-
-
-          </style>
 </head>
 
 <body>
@@ -133,14 +40,12 @@
             <div class="containers">
                 <!-- Content -->
                 <div class="content">
-                    <div class="box">
+                    {{-- <div class="box">
                         <p class="box-text">Onalo Media Expertise</p>
 
-                    </div>
-                    <h1 class="title">
-                        Boost Your Rankings<br>
-                        with Our<br>
-                        Expert SEO Solutions
+                    </div> --}}
+                    <h1 class="title mt-5">
+                       
                     </h1>
                     
                     <p class="description">
@@ -175,11 +80,9 @@
                     </div>
                     <div class="about-content">
                         <span class="about-badge" data-aos="fade-left" data-aos-duration="2000" style="width: 180px">About Company</span>
-                        <h1 class="about-title" data-aos="fade-left" data-aos-duration="2000">Skills to Elevate Your Company Brand</h1>
+                        <h1 class="about-title" data-aos="fade-left" data-aos-duration="2000">Transforming Brands with Creative Excellence</h1>
 
-                        <p class="about-text" data-aos="fade-left" data-aos-duration="1000">It is a long established
-                            fact that a reader will be distracted the readable content
-                            of a page when looking at layout the point established fact that</p>
+                        <p class="about-text" data-aos="fade-left" data-aos-duration="1000">Onalo Media is a branch of Ayesha Solutions Group, delivering innovative marketing, print, and digital media solutions to help businesses thrive in the digital era.</p>
 
                         <div class="progress-wrapper" data-aos="fade-up" data-aos-duration="1000">
                             <!-- Progress Circle 1 -->
@@ -188,11 +91,11 @@
                                     <svg class="progress-svg">
                                         <circle cx="50%" cy="50%" r="35" class="progress-bg"></circle>
                                         <circle cx="50%" cy="50%" r="35" class="progress-bar" stroke-dasharray="220"
-                                            stroke-dashoffset="77"></circle>
+                                            stroke-dashoffset="0"></circle>
                                     </svg>
-                                    <div class="progress-text">65%</div>
+                                    <div class="progress-text">100%</div>
                                 </div>
-                                <p class="progress-label">Paid Search Marketing</p>
+                                <p class="progress-label">Brand Strategy & Positioning</p>
                             </div>
 
                             <!-- Progress Circle 2 -->
@@ -201,11 +104,39 @@
                                     <svg class="progress-svg">
                                         <circle cx="50%" cy="50%" r="35" class="progress-bg"></circle>
                                         <circle cx="50%" cy="50%" r="35" class="progress-bar" stroke-dasharray="220"
-                                            stroke-dashoffset="11"></circle>
+                                            stroke-dashoffset="5"></circle>
                                     </svg>
                                     <div class="progress-text">95%</div>
                                 </div>
-                                <p class="progress-label">Search Engine Optimization</p>
+                                <p class="progress-label">Content Marketing & SEO</p>
+                            </div>
+                        </div>
+
+                        <div class="progress-wrapper" data-aos="fade-up" data-aos-duration="1000">
+                            <!-- Progress Circle 3 -->
+                            <div class="progress-item">
+                                <div class="progress-circle">
+                                    <svg class="progress-svg">
+                                        <circle cx="50%" cy="50%" r="35" class="progress-bg"></circle>
+                                        <circle cx="50%" cy="50%" r="35" class="progress-bar" stroke-dasharray="220"
+                                            stroke-dashoffset="10"></circle>
+                                    </svg>
+                                    <div class="progress-text">90%</div>
+                                </div>
+                                <p class="progress-label">Social Media Advertising</p>
+                            </div>
+
+                            <!-- Progress Circle 4 -->
+                            <div class="progress-item">
+                                <div class="progress-circle">
+                                    <svg class="progress-svg">
+                                        <circle cx="50%" cy="50%" r="35" class="progress-bg"></circle>
+                                        <circle cx="50%" cy="50%" r="35" class="progress-bar" stroke-dasharray="220"
+                                            stroke-dashoffset="0"></circle>
+                                    </svg>
+                                    <div class="progress-text">100%</div>
+                                </div>
+                                <p class="progress-label">Lead Generation & Conversion</p>
                             </div>
                         </div>
 
@@ -217,65 +148,71 @@
                         </div>
                     </div>
                 </div>
-            </div>
-            <!-- Services upper -->
-            <div class="custom-seo-container">
                 <div class="custom-seo-header">
-                    <span class="custom-seo-tag" data-aos="fade-right" data-aos-duration="1000" style="margin-left: 440px; margin-top:200px">
-                        Our SEO SERVICES
-                    </span>
+                    
                     <a href="{{ url('/contact') }}" style="text-decoration: none"><button class="custom-seo-btn md:block hidden" data-aos="fade-right" data-aos-duration="1000"
                         data-aos-delay="700">
                         Request A Free Consultation
                     </button></a>
                 </div>
+            </div>
+            <!-- Services upper -->
+            <div class="custom-seo-container">
+                <div class="custom-blog-container text-center">
+                    <span class="custom-blog-badge" data-aos="fade-left" data-aos-duration="1000" style="width:170px"><h5>Our Services</h5></span>
+                    
+                </div>
+            
                 <h1 class="custom-seo-title">
                     Features Loved by Clients of ONALO MEDIA
                 </h1>
-                
-                <div class="btn-container-services" style="margin-left:400px;">
-                    <a href="javascript:void(0);" onclick="filterCards('digital')" style="text-decoration: none" class="pricing-button" data-aos="fade-right" data-aos-duration="1000">
+            
+                <!-- Filter Buttons -->
+                <div class="btn-container-services d-flex justify-content-center flex-wrap mb-5">
+                    <a href="javascript:void(0);" onclick="filterCards('digital')" class="pricing-button text-decoration-none" data-category="digital" data-aos="fade-right" data-aos-duration="1000">
                         Digital Media
                     </a>
-                    <a href="javascript:void(0);" onclick="filterCards('print')" style="text-decoration: none" class="pricing-button" data-aos="fade-right" data-aos-duration="1000">
+                    <a href="javascript:void(0);" onclick="filterCards('print')" class="pricing-button text-decoration-none" data-category="print" data-aos="fade-right" data-aos-duration="1000">
                         Print Media
                     </a>
                 </div>
                 
-            </div>
-            <!-- Services -->
-            <div class="container">
-                <!-- Card 1 -->
-                <div class="row" id="card-container" style="display: flex; flex-wrap: wrap; gap: 20px;">
-                    <!-- Cards for both categories -->
+                <!-- Services Section -->
+                <div class="row justify-content-center g-4" id="card-container">
                     @foreach ($cards as $card)
-                        <div class="col-3 card-category" style="max-width: 270px; margin-bottom: 20px;" data-category="{{ $card->category }}">
-                            <a href="{{ route('services') }}" style="text-decoration: none; width: 100%; height: 600px;">
-                                <div class="custom-card1" data-aos="fade-up" data-aos-duration="700">
-                                    <div class="custom-card-header">
+                        <div class="col-12 col-sm-6 col-md-6 col-lg-3 card-category" data-category="{{ $card->category }}">
+                             <a href="{{ $card->link }}" class="d-block text-decoration-none h-100">
+                                <div class="custom-card1 h-100 d-flex flex-column justify-content-start" data-aos="fade-up" data-aos-duration="700">
+                                    <div class="custom-card-header mb-3">
                                         <div class="custom-card-icon">
-                                            <img src="{{ asset($card->image) }}" alt="{{ $card->title }}">
+                                            <img src="{{ asset($card->image) }}" alt="{{ $card->title }}" class="img-fluid">
                                         </div>
                                     </div>
                                     <h1 class="custom-card-heading">{{ $card->title }}</h1>
                                     <p class="custom-card-description">{{ $card->description }}</p>
-                                    <div class="custom-card-footer">
-                                        
-                                    </div>
                                 </div>
                             </a>
                         </div>
                     @endforeach
                 </div>
             </div>
-                
-            <!-- Work Process -->
-            <div class="custom-section">
+            
+
+      <!-- Work Process -->
+     
+      
+      
+    
+    
+ 
+
+<div class="custom-section mt-5">
                 <span class="custom-tag1" id="tag" data-aos="fade-left" data-aos-duration="700" style="width:160px">
                     How It works
                 </span>
                 <h2>Work Process Of ONALO MEDIA</h2>
             </div>
+            
             <div class="custom-container2">
                 <div class="custom-left">
                     <div class="custom-card" data-aos="fade-right" data-aos-duration="700">
@@ -283,9 +220,9 @@
                             <img src="./images/settings.png" class="custom-img" alt="">
                         </div>
                         <div class="custom-content">
-                            <h1 class="custom-title">Comprehensive Website Audit</h1>
-                            <p>We begin with a detailed consultation your market business goals, target audience,
-                                marketing efforts.</p>
+                            <h1 class="custom-title">Understanding Your Business
+                            </h1>
+                            <p>We begin by analyzing your brand, target audience, and marketing goals to create a solid foundation for your strategy.</p>
                         </div>
                     </div>
                     <div class="custom-card hovered" data-aos="fade-right" data-aos-duration="700" data-aos-delay="100">
@@ -293,9 +230,8 @@
                             <img src="./images/world.svg" class="custom-img" alt="">
                         </div>
                         <div class="custom-content">
-                            <h1 class="custom-title">Customized SEO Strategy</h1>
-                            <p>Search Engine Optimize (SEO) best marketing is to essential for boosting your website
-                                visibility in best.</p>
+                            <h1 class="custom-title">Strategic Planning & Research</h1>
+                            <p>Our team conducts in-depth market research and competitor analysis to develop a customized marketing plan.</p>
                         </div>
                     </div>
                     <div class="custom-card" data-aos="fade-right" data-aos-duration="700" data-aos-delay="200">
@@ -303,9 +239,17 @@
                             <img src="./images/envelope.png" class="custom-img" alt="">
                         </div>
                         <div class="custom-content">
-                            <h1 class="custom-title">Continuous Optimization</h1>
-                            <p>Our team conducts thorough research to analyze your industry, competitors, an audience
-                                behavior.</p>
+                            <h1 class="custom-title">Implementation & Execution</h1>
+                            <p>We launch data-driven campaigns across multiple digital channels, ensuring maximum reach and engagement.</p>
+                        </div>
+                    </div>
+                    <div class="custom-card hovered" data-aos="fade-right" data-aos-duration="700" data-aos-delay="100">
+                        <div class="custom-icon">
+                            <img src="./images/world.svg" class="custom-img" alt="">
+                        </div>
+                        <div class="custom-content">
+                            <h1 class="custom-title">Performance Tracking & Optimization</h1>
+                            <p>We continuously monitor campaign performance, refine strategies, and optimize results for sustained growth.</p>
                         </div>
                     </div>
                 </div>
@@ -313,6 +257,13 @@
                     <img src="./images/work process of softex.png" class="custom-img-full" alt="">
                 </div>
             </div>
+        </div>
+
+        <section class="image-section">
+            <div class="image-container">
+                <img src="./images/flowchart.png" class="custom-img-full" alt="Flowchart" data-aos="fade-left" data-aos-duration="700">
+            </div>
+        </section>
             
             <section class="custom-step-section">
                 <div class="custom-step-container ">
@@ -323,7 +274,7 @@
                                 alt="case-study" />
                         </div>
                         <h4 class="custom-step-title">Research</h4>
-                        <p class="custom-step-text">Migrating your rank Google Analytics to another solution.</p>
+                        <p class="custom-step-text">We dig deep into market trends, competitors, and audience behavior to craft the perfect strategy.</p>
                         <span class="custom-step-badge custom-badge-blue">1ST STEP</span>
                     </div>
 
@@ -334,7 +285,7 @@
                                 alt="sorting-options" />
                         </div>
                         <h4 class="custom-step-title">Customize</h4>
-                        <p class="custom-step-text">Migrating your rank Google Analytics to another solution.</p>
+                        <p class="custom-step-text">Your business is unique, and so is our approach. We shape solutions that fit your goals perfectly.</p>
                         <span class="custom-step-badge custom-badge-orange">2ND STEP</span>
                     </div>
 
@@ -345,7 +296,7 @@
                                 alt="external-targeting-finance-trading-and-banking-smashingstocks-mixed-smashing-stocks-2" />
                         </div>
                         <h4 class="custom-step-title">Targeting</h4>
-                        <p class="custom-step-text">Migrating your rank Google Analytics to another solution.</p>
+                        <p class="custom-step-text">Reaching the right people at the right time, our smart targeting turns leads into loyal customers.</p>
                         <span class="custom-step-badge custom-badge-blue">3RD STEP</span>
                     </div>
 
@@ -355,12 +306,13 @@
                                 alt="define-location" />
                         </div>
                         <h4 class="custom-step-title">Result</h4>
-                        <p class="custom-step-text">Migrating your rank Google Analytics to another solution.</p>
+                        <p class="custom-step-text">More visibility, more engagement, and real growth you can see and measure.</p>
                         <span class="custom-step-badge custom-badge-orange">4TH STEP</span>
                     </div>
 
                 </div>
             </section>
+            
             <!-- Case Studies -->
             <div class="team-container-upper">
                 <span class="Case-studies-tag mt-5" data-aos="fade-left" data-aos-duration="1000" style="width:190px">Featured Projects</span>
@@ -368,48 +320,61 @@
             </div>
             <div class="grid-container" id="grid-container">
                 <div class="card-case-studies card-large">
-                    <img src="/images/Driving Engagement The Success Story of C-1.jpg" alt="Web Design" />
+                    <img src="/images/28.png" alt="Web Design" />
                     <p class="card-title-case-studies">Web Design</p>
                 </div>
                 <div class="card-case-studies card-large">
-                    <img src="/images/From Local to Global Scaling C-2.jpg" alt="Social Media Posts" />
+                    <img src="/images/5898.png" alt="Social Media Posts" />
                     <p class="card-title-case-studies">Social Media Posts</p>
                 </div>
                 <div class="card-case-studies">
-                    <img src="images/The Impact of AI on Content CreationB-4.jpg" alt="Marketing Campaign" />
+                    <img src="images/32.png" alt="Marketing Campaign" />
                     <p class="card-title-case-studies">Marketing Campaign</p>
                 </div>
                 <div class="card-case-studies">
-                    <img src="images/Influencer Marketing ROI C-4.jpg" alt="Brand Design" />
+                    <img src="images/29.png" alt="Motion Graphics" />
+                    <p class="card-title-case-studies">Motion Graphics</p>
+                </div>
+                <div class="card-case-studies">
+                    <img src="images/30.png" alt="Brand Design" />
                     <p class="card-title-case-studies">Brand Design</p>
                 </div>
                 <div class="card-case-studies">
-                    <img src="images/Reaching New Heights How X C-5.jpg" alt="Brand Design" />
-                    <p class="card-title-case-studies">Brand Design</p>
-                </div>
-                <div class="card-case-studies">
-                    <img src="images/Revolutionizing Brand C-6.jpg" alt="Packaging Design" />
+                    <img src="images/31.png" alt="Packaging Design" />
                     <p class="card-title-case-studies">Packaging Design</p>
                 </div>
             </div>
             <!-- Team Member -->
-            <div class="team-container-upper">
-                <span class="team-tag" data-aos="fade-left" data-aos-duration="1000" style="width:120px">Our TEAM</span>
-                <h2 class="team-heading">Experts SEO Marketing Team</h2>
-            </div>
-            <div class="team-container" id="team-container">
-                @foreach($teamMembers as $member)
-                <div class="team-card" data-aos="fade-up" data-aos-delay="0" data-aos-duration="1000">
-                    <img src="{{ asset($member->image) }}" alt="{{ $member->name }}" class="team-image" style="width: 340px;height: 300px" />
-                    <div class="team-info">
-                        <div class="team-header text-center">
-                            <h1 class="team-name ">{{ $member->name }}</h1>
-                        </div>
-                        <p class="team-role text-center">{{ $member->role }}</p>
+            
+            <div class="text-center">
+                <div class="team-container-upper">
+                    <div class="custom-blog-container text-center">
+                        <span class="custom-blog-badge" data-aos="fade-left" data-aos-duration="1000" style="width:120px;">
+                            OUR TEAM
+                        </span>
                     </div>
+                    <h2 class="team-heading mt-3">Meet the creative minds at Onalo Media</h2>
                 </div>
-                @endforeach
+            
+                <div class="team-container d-flex flex-wrap justify-content-center gap-4" id="team-container">
+                    @foreach($teamMembers as $member)
+                    <div class="team-card text-center shadow p-4 rounded" data-aos="fade-up" data-aos-delay="0" data-aos-duration="1000" 
+                         style="width: 280px;">
+                        <img src="{{ asset($member->image) }}" alt="{{ $member->name }}" 
+                             class="team-image" 
+                             style="width: 100%; height: 280px; object-fit: cover;">
+                        <div class="team-info mt-3">
+                            <h3 class="team-name fw-bold">{{ $member->name }}</h3>
+                            <p class="team-role text-muted text-center">{{ $member->role }}</p>
+                        </div>
+                    </div>
+                    @endforeach
+                </div>
+                
             </div>
+            
+            
+            
             <!-- Pricing -->
              {{--<div class="pricing-header">
                 <span class="pricing-badge" data-aos="fade-left" data-aos-duration="1000">
@@ -726,56 +691,59 @@
                         src="images/right-icon.svg" alt=""></button>
             </div> --}}
             <!-- Blog -->
-            <div class="custom-blog-container">
-                <span class="custom-blog-badge" data-aos="fade-left" data-aos-duration="1000" style="width:120px">OUR BLOG</span>
-                <h2 class="custom-blog-heading">Our Latest Articles & Blog</h2>
-            </div>
             
-                <div class="blog-container container">
-                  @foreach($blogs as $blog)
-                  <section class="blog-card">
-                      <img src="{{ asset($blog->image) }}" alt="Blog Image" class="blog-image">
-                      <div class="blog-details">
-                          <div class="blog-meta">
-                              <span class="author">{{ $blog->author }}</span> | 
-                              <span class="date">{{ \Carbon\Carbon::parse($blog->published_at)->format('F d, Y') }}</span>
-                          </div>
-                          <h2 class="blog-title">{{ $blog->title }}</h2>
-                          <p class="blog-description">
-                              {{ Str::limit($blog->description, 200) }}<button href="#" class="read-more btn btn-sm text-light" data-id="{{ $blog->id }}" style="background-color: #800000">Read More</button>
-                          </p>
-                      </div>
-                  </section>
-                  @endforeach
+                <div class="custom-blog-container text-center mb-4">
+                    <span class="custom-blog-badge" data-aos="fade-left" data-aos-duration="1000" style="width:120px;">OUR BLOG</span>
+                    <h2 class="custom-blog-heading">Our Latest Articles & Blog</h2>
+                </div>
+            
+                <div class="d-flex flex-wrap gap-3 justify-content-center">
+                    @foreach($blogs as $blog)
+                    <div class="card shadow-sm border-0" style="width: 350px;">
+                        <img src="{{ asset($blog->image) }}" alt="Blog Image" class="card-img-top">
+                        <div class="card-body text-center">
+                            <div class="text-muted mb-2">
+                                <span class="fw-bold">{{ $blog->author }}</span> | 
+                                <span>{{ \Carbon\Carbon::parse($blog->published_at)->format('F d, Y') }}</span>
+                            </div>
+                            <h5 class="card-title">{{ $blog->title }}</h5>
+                            <a href="{{ route('blogs.show', $blog->id) }}" class="btn text-light" style="background-color: maroon">Read More</a>
+                        </div>
+                    </div>
+                    @endforeach
+                </div>
+           
+            
+            
                   
                   <!-- Full-screen modal for showing complete blog -->
-                  <div id="full-blog-modal" class="modal" style="display:none;">
-                      <div class="modal-content">
-                          <span id="close-btn" class="close-btn">&times;</span>
-                          <h2 id="modal-title"></h2>
-                          <p id="modal-author"></p>
-                          <p id="modal-date"></p>
-                          <p id="modal-description"></p>
-                      </div>
-                  </div>
-                  
+                  {{-- <div id="full-blog-modal" class="modal" style="display:none;">
+                    <div class="modal-content">
+                        <span id="close-btn" class="close-btn">&times;</span>
+                        <h2 id="modal-title"></h2>
+                        <p id="modal-author"></p>
+                        <p id="modal-date"></p>
+                        <p id="modal-description"></p>
+                    </div>
+                </div> --}}
+                </div>
+            
   
   
             <!-- Contact US -->
-            <div class="custom-testimonials-container">
-                <span class="custom-testimonials-label" data-aos="fade-left" data-aos-duration="1000" style="width:150px; margin-left: 450px">
-                    CONTACT US
-                </span>
+            <div class="custom-testimonials-container mt-r">
+                <div class="custom-blog-container text-center">
+                    <span class="custom-blog-badge" data-aos="fade-left" data-aos-duration="1000" style="width:160px">CONTACT US</span>
+                    
+                </div>
                 <div class="custom-testimonials-content">
                     <h2 class="custom-testimonials-heading" data-aos="fade-up" data-aos-delay="100"
                         data-aos-duration="1000">
-                        How can we help you today?
+                        How Can We Assist You Today?
                     </h2>
-                    <p class="custom-testimonials-description" data-aos="fade-up" data-aos-delay="100"
+                    <p class="custom-testimonials-description mt-5" data-aos="fade-up" data-aos-delay="100"
                         data-aos-duration="1000">
-                        The a long established fact that a reader will be
-                        distracted the readable content of page when
-                        looking at layout the point.
+                        We’re here to answer your questions and help you every step of the way. Reach out to us for inquiries, collaborations, or support.
                     </p>
                 </div>
             </div>
@@ -785,42 +753,233 @@
                         <h1 class="form-title">Get in Touch</h1>
                         <form action="{{ url('/home') }}" method="POST" class="contact-form">
                             @csrf
-                            <div class="form-info-boxes">
-                                <input type="text" name="first_name" class="form-input" placeholder="First Name" required />
+                            <div class="form-info-boxes m-2">
+                                <input type="text" name="first_name" class="form-input " placeholder="First Name" required />
                                 <input type="text" name="last_name" class="form-input" placeholder="Last Name" required />
                             </div>
-                            <div class="form-info-boxes">
+                            <div class="form-info-boxes m-2">
                                 <input type="email" name="email" class="form-input" placeholder="Email Address" required />
                                 <input type="tel" name="phone" class="form-input" placeholder="Phone Number" required />
                             </div>
-                            <div class="form-info-boxes">
+                            <div class="form-info-boxes m-2">
                                 <select name="country" class="form-input" required>
-                                    <option value="" disabled selected>Select Country</option>
-                                    <option value="USA">USA</option>
-                                    <option value="India">India</option>
-                                    <option value="Pakistan">Pakistan</option>
-                                    <option value="Bangladesh">Bangladesh</option>
+                                    
+                                        <option value="" disabled selected>Select Country</option>
+                                        <option value="Afghanistan">Afghanistan</option>
+                                        <option value="Albania">Albania</option>
+                                        <option value="Algeria">Algeria</option>
+                                        <option value="Andorra">Andorra</option>
+                                        <option value="Angola">Angola</option>
+                                        <option value="Antigua and Barbuda">Antigua and Barbuda</option>
+                                        <option value="Argentina">Argentina</option>
+                                        <option value="Armenia">Armenia</option>
+                                        <option value="Australia">Australia</option>
+                                        <option value="Austria">Austria</option>
+                                        <option value="Azerbaijan">Azerbaijan</option>
+                                        <option value="Bahamas">Bahamas</option>
+                                        <option value="Bahrain">Bahrain</option>
+                                        <option value="Bangladesh">Bangladesh</option>
+                                        <option value="Barbados">Barbados</option>
+                                        <option value="Belarus">Belarus</option>
+                                        <option value="Belgium">Belgium</option>
+                                        <option value="Belize">Belize</option>
+                                        <option value="Benin">Benin</option>
+                                        <option value="Bhutan">Bhutan</option>
+                                        <option value="Bolivia">Bolivia</option>
+                                        <option value="Bosnia and Herzegovina">Bosnia and Herzegovina</option>
+                                        <option value="Botswana">Botswana</option>
+                                        <option value="Brazil">Brazil</option>
+                                        <option value="Brunei">Brunei</option>
+                                        <option value="Bulgaria">Bulgaria</option>
+                                        <option value="Burkina Faso">Burkina Faso</option>
+                                        <option value="Burundi">Burundi</option>
+                                        <option value="Cabo Verde">Cabo Verde</option>
+                                        <option value="Cambodia">Cambodia</option>
+                                        <option value="Cameroon">Cameroon</option>
+                                        <option value="Canada">Canada</option>
+                                        <option value="Central African Republic">Central African Republic</option>
+                                        <option value="Chad">Chad</option>
+                                        <option value="Chile">Chile</option>
+                                        <option value="China">China</option>
+                                        <option value="Colombia">Colombia</option>
+                                        <option value="Comoros">Comoros</option>
+                                        <option value="Congo">Congo</option>
+                                        <option value="Costa Rica">Costa Rica</option>
+                                        <option value="Croatia">Croatia</option>
+                                        <option value="Cuba">Cuba</option>
+                                        <option value="Cyprus">Cyprus</option>
+                                        <option value="Czech Republic">Czech Republic</option>
+                                        <option value="Denmark">Denmark</option>
+                                        <option value="Djibouti">Djibouti</option>
+                                        <option value="Dominica">Dominica</option>
+                                        <option value="Dominican Republic">Dominican Republic</option>
+                                        <option value="Ecuador">Ecuador</option>
+                                        <option value="Egypt">Egypt</option>
+                                        <option value="El Salvador">El Salvador</option>
+                                        <option value="Equatorial Guinea">Equatorial Guinea</option>
+                                        <option value="Eritrea">Eritrea</option>
+                                        <option value="Estonia">Estonia</option>
+                                        <option value="Eswatini">Eswatini</option>
+                                        <option value="Ethiopia">Ethiopia</option>
+                                        <option value="Fiji">Fiji</option>
+                                        <option value="Finland">Finland</option>
+                                        <option value="France">France</option>
+                                        <option value="Gabon">Gabon</option>
+                                        <option value="Gambia">Gambia</option>
+                                        <option value="Georgia">Georgia</option>
+                                        <option value="Germany">Germany</option>
+                                        <option value="Ghana">Ghana</option>
+                                        <option value="Greece">Greece</option>
+                                        <option value="Grenada">Grenada</option>
+                                        <option value="Guatemala">Guatemala</option>
+                                        <option value="Guinea">Guinea</option>
+                                        <option value="Guinea-Bissau">Guinea-Bissau</option>
+                                        <option value="Guyana">Guyana</option>
+                                        <option value="Haiti">Haiti</option>
+                                        <option value="Honduras">Honduras</option>
+                                        <option value="Hungary">Hungary</option>
+                                        <option value="Iceland">Iceland</option>
+                                        <option value="India">India</option>
+                                        <option value="Indonesia">Indonesia</option>
+                                        <option value="Iran">Iran</option>
+                                        <option value="Iraq">Iraq</option>
+                                        <option value="Ireland">Ireland</option>
+                                        <option value="Israel">Israel</option>
+                                        <option value="Italy">Italy</option>
+                                        <option value="Jamaica">Jamaica</option>
+                                        <option value="Japan">Japan</option>
+                                        <option value="Jordan">Jordan</option>
+                                        <option value="Kazakhstan">Kazakhstan</option>
+                                        <option value="Kenya">Kenya</option>
+                                        <option value="Kiribati">Kiribati</option>
+                                        <option value="Korea, North">Korea, North</option>
+                                        <option value="Korea, South">Korea, South</option>
+                                        <option value="Kuwait">Kuwait</option>
+                                        <option value="Kyrgyzstan">Kyrgyzstan</option>
+                                        <option value="Laos">Laos</option>
+                                        <option value="Latvia">Latvia</option>
+                                        <option value="Lebanon">Lebanon</option>
+                                        <option value="Lesotho">Lesotho</option>
+                                        <option value="Liberia">Liberia</option>
+                                        <option value="Libya">Libya</option>
+                                        <option value="Liechtenstein">Liechtenstein</option>
+                                        <option value="Lithuania">Lithuania</option>
+                                        <option value="Luxembourg">Luxembourg</option>
+                                        <option value="Madagascar">Madagascar</option>
+                                        <option value="Malawi">Malawi</option>
+                                        <option value="Malaysia">Malaysia</option>
+                                        <option value="Maldives">Maldives</option>
+                                        <option value="Mali">Mali</option>
+                                        <option value="Malta">Malta</option>
+                                        <option value="Marshall Islands">Marshall Islands</option>
+                                        <option value="Mauritania">Mauritania</option>
+                                        <option value="Mauritius">Mauritius</option>
+                                        <option value="Mexico">Mexico</option>
+                                        <option value="Micronesia">Micronesia</option>
+                                        <option value="Moldova">Moldova</option>
+                                        <option value="Monaco">Monaco</option>
+                                        <option value="Mongolia">Mongolia</option>
+                                        <option value="Montenegro">Montenegro</option>
+                                        <option value="Morocco">Morocco</option>
+                                        <option value="Mozambique">Mozambique</option>
+                                        <option value="Myanmar">Myanmar</option>
+                                        <option value="Namibia">Namibia</option>
+                                        <option value="Nauru">Nauru</option>
+                                        <option value="Nepal">Nepal</option>
+                                        <option value="Netherlands">Netherlands</option>
+                                        <option value="New Zealand">New Zealand</option>
+                                        <option value="Nicaragua">Nicaragua</option>
+                                        <option value="Niger">Niger</option>
+                                        <option value="Nigeria">Nigeria</option>
+                                        <option value="North Macedonia">North Macedonia</option>
+                                        <option value="Norway">Norway</option>
+                                        <option value="Oman">Oman</option>
+                                        <option value="Pakistan">Pakistan</option>
+                                        <option value="Palau">Palau</option>
+                                        <option value="Panama">Panama</option>
+                                        <option value="Papua New Guinea">Papua New Guinea</option>
+                                        <option value="Paraguay">Paraguay</option>
+                                        <option value="Peru">Peru</option>
+                                        <option value="Philippines">Philippines</option>
+                                        <option value="Poland">Poland</option>
+                                        <option value="Portugal">Portugal</option>
+                                        <option value="Puerto Rico">Puerto Rico</option>
+                                        <option value="Qatar">Qatar</option>
+                                        <option value="Romania">Romania</option>
+                                        <option value="Russia">Russia</option>
+                                        <option value="Rwanda">Rwanda</option>
+                                        <option value="Saint Kitts and Nevis">Saint Kitts and Nevis</option>
+                                        <option value="Saint Lucia">Saint Lucia</option>
+                                        <option value="Saint Vincent and the Grenadines">Saint Vincent and the Grenadines</option>
+                                        <option value="Samoa">Samoa</option>
+                                        <option value="San Marino">San Marino</option>
+                                        <option value="Sao Tome and Principe">Sao Tome and Principe</option>
+                                        <option value="Saudi Arabia">Saudi Arabia</option>
+                                        <option value="Senegal">Senegal</option>
+                                        <option value="Serbia">Serbia</option>
+                                        <option value="Seychelles">Seychelles</option>
+                                        <option value="Sierra Leone">Sierra Leone</option>
+                                        <option value="Singapore">Singapore</option>
+                                        <option value="Slovakia">Slovakia</option>
+                                        <option value="Slovenia">Slovenia</option>
+                                        <option value="Solomon Islands">Solomon Islands</option>
+                                        <option value="Somalia">Somalia</option>
+                                        <option value="South Africa">South Africa</option>
+                                        <option value="South Korea">South Korea</option>
+                                        <option value="South Sudan">South Sudan</option>
+                                        <option value="Spain">Spain</option>
+                                        <option value="Sri Lanka">Sri Lanka</option>
+                                        <option value="Sudan">Sudan</option>
+                                        <option value="Suriname">Suriname</option>
+                                        <option value="Sweden">Sweden</option>
+                                        <option value="Switzerland">Switzerland</option>
+                                        <option value="Syria">Syria</option>
+                                        <option value="Taiwan">Taiwan</option>
+                                        <option value="Tajikistan">Tajikistan</option>
+                                        <option value="Tanzania">Tanzania</option>
+                                        <option value="Thailand">Thailand</option>
+                                        <option value="Togo">Togo</option>
+                                        <option value="Tonga">Tonga</option>
+                                        <option value="Trinidad and Tobago">Trinidad and Tobago</option>
+                                        <option value="Tunisia">Tunisia</option>
+                                        <option value="Turkey">Turkey</option>
+                                        <option value="Turkmenistan">Turkmenistan</option>
+                                        <option value="Tuvalu">Tuvalu</option>
+                                        <option value="Uganda">Uganda</option>
+                                        <option value="Ukraine">Ukraine</option>
+                                        <option value="United Arab Emirates">United Arab Emirates</option>
+                                        <option value="United Kingdom">United Kingdom</option>
+                                        <option value="United States">United States</option>
+                                        <option value="Uruguay">Uruguay</option>
+                                        <option value="Uzbekistan">Uzbekistan</option>
+                                        <option value="Vanuatu">Vanuatu</option>
+                                        <option value="Vatican City">Vatican City</option>
+                                        <option value="Venezuela">Venezuela</option>
+                                        <option value="Vietnam">Vietnam</option>
+                                        <option value="Yemen">Yemen</option>
+                                        <option value="Zambia">Zambia</option>
+                                        <option value="Zimbabwe">Zimbabwe</option>
+                                                            
+                                
                                 </select>
                             </div>
-                            <textarea name="message" class="form-input form-text-area" placeholder="Your Message" required></textarea>
-                            <div class="form-info">
-                                <input type="checkbox" style="margin-top: 5px;" />
-                                <p>
-                                    Collaboratively formulate principle capital. Progressively evolve user.
-                                </p>
-                            </div>
+                            <textarea name="message" class="form-input form-text-area m-2" placeholder="Your Message" required></textarea>
+                           
                             <button type="submit" class="form-btn">
-                                Free Consultation <span>→</span>
+                                Consultation <span>→</span>
                             </button>
                         </form>
                     </div>
                 
                     <div class="map">
-                        <iframe width="100%" height="100%" frameborder="0" style="border-radius: 20px;" allowfullscreen
-                            loading="lazy"
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.7979296853837!2d144.9617242753708!3d-37.81820183429083!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642b384a66f05%3A0x184e7067954ebf3b!2s13%2F2%20Elizabeth%20St%2C%20Melbourne%20VIC%203000%2C%20Australia!5e0!3m2!1sen!2s!4v1734374395254!5m2!1sen!2s"></iframe>
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3395.0729682372767!2d-8.068428599999999!3d31.686573099999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xdafeb9ee02fc949%3A0xb04ff69a32799e87!2sBab%20Essour!5e0!3m2!1sen!2sus!4v1743104191375!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                     </div>
-                </div></div></div></div>
+                </div>
+                </div>
+                </div>
+            </div>  
+        </div>
+
 
            
             
@@ -828,24 +987,34 @@
            
             @include('include.footer')
 
-<script>
-    function filterCards(category) {
-        // Hide all cards first
-        document.querySelectorAll('.card-category').forEach(function (card) {
-            card.style.display = 'none';  // Hide all cards
-        });
-
-        // Show cards of the selected category
-        document.querySelectorAll('.card-category').forEach(function (card) {
-            if (card.getAttribute('data-category') === category) {
-                card.style.display = 'block';  // Show the cards of the selected category
-            }
-        });
-    }
-
-    // Initial state: Show all cards by default
-    filterCards('digital');
-</script>
+            <script>
+                function filterCards(category) {
+                    // Hide all cards first
+                    document.querySelectorAll('.card-category').forEach(function (card) {
+                        card.style.display = 'none';  // Hide all cards
+                    });
+            
+                    // Show cards of the selected category
+                    document.querySelectorAll('.card-category').forEach(function (card) {
+                        if (card.getAttribute('data-category') === category) {
+                            card.style.display = 'block';  // Show the cards of the selected category
+                        }
+                    });
+            
+                    // Remove 'active' class from all buttons
+                    document.querySelectorAll('.pricing-button').forEach(function (btn) {
+                        btn.classList.remove('active');
+                    });
+            
+                    // Add 'active' class to the clicked button
+                    const activeBtn = document.querySelector(`.pricing-button[data-category="${category}"]`);
+                    activeBtn.classList.add('active');
+                }
+            
+                // Initial state: Show all cards by default
+                filterCards('digital');
+            </script>
+            
 
 <script>
     // Get all the close buttons
@@ -868,49 +1037,43 @@
     });
 </script>
 
-<script>
-    document.addEventListener('DOMContentLoaded', function() {
-// Get modal and close button
-var modal = document.getElementById("full-blog-modal");
-var closeBtn = document.getElementById("close-btn");
+{{-- <script>
+document.addEventListener("DOMContentLoaded", function () {
+    let readMoreButtons = document.querySelectorAll(".btn-sm");
+    let modal = document.getElementById("full-blog-modal");
+    let closeModal = document.getElementById("close-btn");
 
-// Event listener for Read More button
-var readMoreButtons = document.querySelectorAll('.read-more');
-readMoreButtons.forEach(function(button) {
-    button.addEventListener('click', function(e) {
-        e.preventDefault();
-        var blogId = e.target.getAttribute('data-id');
-        
-        // Fetch the full blog details from the server
-        fetch(`/getBlogDetails/${blogId}`)
-            .then(response => response.json())
-            .then(data => {
-                // Set the modal content with the blog data
-                document.getElementById("modal-title").innerText = data.title;
-                document.getElementById("modal-author").innerText = "By " + data.author;
-                document.getElementById("modal-date").innerText = data.date;
-                document.getElementById("modal-description").innerText = data.description;
-                
-                // Show the modal
-                modal.style.display = "flex";
-            });
+    readMoreButtons.forEach(button => {
+        button.addEventListener("click", function (event) {
+            event.preventDefault();
+            let blogId = this.getAttribute("data-id");
+
+            fetch(`/get-blog/${blogId}`)
+                .then(response => response.json())
+                .then(data => {
+                    document.getElementById("modal-title").textContent = data.title;
+                    document.getElementById("modal-author").textContent = "By: " + data.author;
+                    document.getElementById("modal-date").textContent = "Published on: " + data.published_at;
+                    document.getElementById("modal-description").textContent = data.description;
+
+                    modal.style.display = "block";
+                })
+                .catch(error => console.log("Error fetching blog:", error));
+        });
+    });
+
+    closeModal.addEventListener("click", function () {
+        modal.style.display = "none";
+    });
+
+    window.addEventListener("click", function (event) {
+        if (event.target === modal) {
+            modal.style.display = "none";
+        }
     });
 });
+</script> --}}
 
-// Event listener for closing the modal
-closeBtn.addEventListener('click', function() {
-    modal.style.display = "none";
-});
-
-// Close the modal when clicking outside the modal content
-window.addEventListener('click', function(e) {
-    if (e.target === modal) {
-        modal.style.display = "none";
-    }
-});
-});
-
-  </script>
 
 </body>
 </html>
