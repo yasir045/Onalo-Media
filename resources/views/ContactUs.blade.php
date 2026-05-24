@@ -20,6 +20,40 @@
 
 <body>
    @include('include.header')
+   @if(session('success'))
+    <div class="alert" id="alertBox" style="background-color: #9213139d; color: #fff; position: fixed; top: 20px; left: 50%; transform: translateX(-50%); z-index: 9999; width: 60%; padding: 15px 20px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); font-size: 16px;">
+        <span class="close-btn" onclick="closeAlert()" style="position: absolute; top: 10px; right: 20px; cursor: pointer; font-size: 22px; font-weight: bold;">&times;</span>
+        {{ session('success') }}
+    </div>
+@endif
+
+@if(session('error'))
+    <div class="alert" id="alertBox" style="background-color: #9213139d; color: #fff; position: fixed; top: 20px; left: 50%; transform: translateX(-50%); z-index: 9999; width: 60%; padding: 15px 20px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); font-size: 16px;">
+        <span class="close-btn" onclick="closeAlert()" style="position: absolute; top: 10px; right: 20px; cursor: pointer; font-size: 22px; font-weight: bold;">&times;</span>
+        {{ session('error') }}
+    </div>
+@endif
+
+<script>
+    // Auto-hide after 3 seconds with fade-out
+    setTimeout(function () {
+        let alertBox = document.getElementById('alertBox');
+        if (alertBox) {
+            alertBox.style.transition = "opacity 0.5s ease";
+            alertBox.style.opacity = 0;
+            setTimeout(() => alertBox.remove(), 500); // remove after fade
+        }
+    }, 3000);
+
+    // Close button functionality
+    function closeAlert() {
+        let alertBox = document.getElementById('alertBox');
+        if (alertBox) {
+            alertBox.remove();
+        }
+    }
+</script>
+
             <!-- Banner -->
             <div class="Contact-banner">
                 <img src="../images/contact.jpg" alt="">
@@ -346,11 +380,7 @@
                 </div>
             </section> --}}
             <!-- Map -->
-            <div class="map-container mt-5">
-                <iframe width="100%" height="100%" frameborder="0" allowfullscreen="" loading="lazy"
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3395.0729682372767!2d-8.068428599999999!3d31.686573099999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xdafeb9ee02fc949%3A0xb04ff69a32799e87!2sBab%20Essour!5e0!3m2!1sen!2sus!4v1743104191375!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-                    style="border-radius: 20px;"></iframe>
-            </div>
+           <div style="width: 100%"><iframe width="100%" height="600" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://maps.google.com/maps?width=100%25&amp;height=600&amp;hl=en&amp;q=3050,%20Manhattan,%20Kansas%2066506,%20USA+(Onalo%20media)&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"><a href="https://www.mapsdirections.info/calcular-la-población-en-un-mapa">Mapa de población</a></iframe></div>
            {{-- footer --}}
            @include('include.footer')
 

@@ -101,7 +101,7 @@
                             <!-- Job Information -->
                             <div class="job-info w-100">
                                 <ul class="job-taglist list-unstyled mb-2 text-center text-lg-start">
-                                    <li><a class="fs-14 text-dark" href="/company/{{ $job->company }}">{{ $job->company }}</a></li>
+                                    <li><p class="fs-14 text-dark">{{ $job->company }}</p></li>
                                 </ul>
                                 <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start mb-2">
                                     <h3 class="fs-5 fw-semibold text-dark mb-0 me-5 text-center text-lg-start">

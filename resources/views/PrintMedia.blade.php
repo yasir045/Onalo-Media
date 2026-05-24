@@ -125,29 +125,14 @@
                             <h2>Our commitment is client satisfaction</h2>
                         </div>
                         <ul class="expertise-points">
-                            <li data-aos="fade-up" data-aos-duration="1000">Organizational structure model</li>
-                            <li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">Satisfaction guarantee
-                            </li>
-                            <li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500">Ontime delivery</li>
+                           <li data-aos="fade-up" data-aos-duration="1000">Organizational structure model</li>
+<li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">Satisfaction guarantee</li>
+<li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500">Ontime delivery</li>
+<li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="800">24/7 Customer Support</li>
+<li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="1100">Affordable Pricing Plans</li>
+
                         </ul>
-                        <div class="progress-bars">
-                            <div class="progress">
-                                <span class="label">IT Management</span>
-                                <div class="bar">
-                                    <div class="fill" style="width: 70%;" data-aos="fade-right"
-                                        data-aos-duration="1000"></div>
-                                </div>
-                                <span class="percentage">70%</span>
-                            </div>
-                            <div class="progress">
-                                <span class="label">Data Security</span>
-                                <div class="bar">
-                                    <div class="fill" style="width: 92%;" data-aos="fade-right" data-aos-duration="1000"
-                                        data-aos-delay="200"></div>
-                                </div>
-                                <span class="percentage">92%</span>
-                            </div>
-                        </div>
+                        
                     </div>
                 </div>
             </section>
@@ -243,7 +228,7 @@
             </div> -->
             <!-- Work Process -->
             <div class="custom-section">
-                <span class="custom-tag1" id="tag" data-aos="fade-left" data-aos-duration="700" style="width:160px">
+                <span class="custom-tag1" id="tag" data-aos="fade-left" data-aos-duration="700" style="width:150px">
                     How It works
                 </span>
                 <h2>Work Process Of ONALO MEDIA</h2>
@@ -297,7 +282,7 @@
 
                     <div class="ht-tab-content">
                         <div class="ht-tab-pane tab-active" id="tab1-0">
-                            <div class="row" style="flex-wrap: nowrap; @media (max-width:850px) {
+                            <div class="row1" style="flex-wrap: nowrap; @media (max-width:850px) {
                             .row{
                               flex-wrap: wrap;
                             }
@@ -580,7 +565,7 @@
                 </div>
             </section> -->
             <!-- Team Member -->
-            <div class="container text-center">
+            <div class=" text-center">
                 <div class="team-container-upper">
                     <div class="custom-blog-container text-center mb-4">
                         <div class="custom-blog-container text-center mb-4">

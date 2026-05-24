@@ -203,7 +203,7 @@ div#hamburger img {
 /* Responsive Breakpoints */
 
 /* For Tablets */
-@media (max-width: 1024px) {
+@media (max-width: 1084px) {
     .navbar-links {
         display: none;
     }
@@ -425,7 +425,7 @@ div#hamburger img {
 
 button.prev, button.next {
     position: absolute;
-    top: 50%;
+    top: 250px;
     transform: translateY(-50%);
     background-color: rgba(0, 0, 0, 0.5);
     color: white;
@@ -596,7 +596,7 @@ button.next img{
         width: 40px;
         height: 40px;
         font-size: 1.5rem;
-        top: 25%; /* Adjusted top to move buttons higher */
+         /* Adjusted top to move buttons higher */
     }
 
     button.prev {
@@ -620,7 +620,7 @@ button.next img{
         width: 35px;
         height: 35px;
         font-size: 1.2rem;
-        top: 20%; /* Adjusted top to move buttons higher */
+        top: 130px; /* Adjusted top to move buttons higher */
     }
 
     button.prev {
@@ -1092,7 +1092,10 @@ button.next img{
     background-color: maroon;
     color: white;
 }
-
+.pricing-button.active {
+    border: 2px solid rgb(226, 61, 10);
+    box-shadow: 0 4px 12px rgba(128, 0, 0, 0.5); /* maroon border glow */
+}
 /* Card Update Animation */
 @keyframes cardFadeIn {
     from {
@@ -1186,7 +1189,7 @@ button.next img{
     background: rgba(128, 0, 0, 0.1); /* Transparent maroon */
     font-weight: 600; /* Equivalent to font-semibold */
     width: 120px;
-    
+    padding: 4px 12px;
     border-radius: 9999px; /* Equivalent to rounded-full */
     display: flex;
     
@@ -1308,7 +1311,7 @@ button.next img{
 .custom-img-full {
     width: 100%;
     border-radius: 10px;
-    height: auto;
+   
    
    
 }

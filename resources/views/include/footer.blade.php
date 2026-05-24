@@ -31,11 +31,12 @@
                     </div>
                     <p class="company-desc">Empowering Creativity, Elevating Brands – Your Vision, Our Innovation.</p>
                     <div class="social-icons">
-                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
-                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
-                    </div>
+    <a href="https://www.facebook.com" class="social-icon" target="_blank"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://www.twitter.com" class="social-icon" target="_blank"><i class="fab fa-twitter"></i></a>
+    <a href="https://www.whatsapp.com" class="social-icon" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://www.linkedin.com" class="social-icon" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+</div>
+
                 </div>
         
                 <!-- Quick Links -->
@@ -56,9 +57,12 @@
                     <h3>Contact Us</h3>
                     <div class="contact-info">
                         <p><i class="far fa-envelope"></i> <a href="mailto:info@onalomedia.com" style="text-decoration: none; color: inherit;">info@onalomedia.com</a></p>
-                        <p><i class="fas fa-phone-alt"></i> <a href="+212669882204" style="text-decoration: none; color: inherit;">+212 669 882 204</a></p>
+                        <p style="cursor: pointer;" onclick="window.location.href='tel:+13167124886'">
+  <i class="fas fa-phone-alt"></i> +1 316-712-4886
+</p>
+
                         
-                        <p><i class="fas fa-location-dot"></i> Bab Essour IMM B NR 9, Al Azouzia, Marrakech, Morocco</p>
+                        <p><i class="fas fa-location-dot"></i>3050, Manhattan, Kansas 66506, USA</p>
                     </div>
                     <form action="#" method="POST">
                         @csrf

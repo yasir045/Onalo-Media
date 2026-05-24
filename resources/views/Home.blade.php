@@ -22,19 +22,40 @@
 
 <body>
    @include('include.header')
-   @if(session('success'))
-    <div class="alert alert-success" style="position: fixed; top: 20px; left: 50%; transform: translateX(-50%); z-index: 9999; width: 80%">
-        <span class="close-btn" style="position: absolute; top: 10px; right: 20px; cursor: pointer; font-size: 20px; font-weight: bold; color: black;">&times;</span>
+  @if(session('success'))
+    <div class="alert" id="alertBox" style="background-color: #9213139d; color: #fff; position: fixed; top: 20px; left: 50%; transform: translateX(-50%); z-index: 9999; width: 60%; padding: 15px 20px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); font-size: 16px;">
+        <span class="close-btn" onclick="closeAlert()" style="position: absolute; top: 10px; right: 20px; cursor: pointer; font-size: 22px; font-weight: bold;">&times;</span>
         {{ session('success') }}
     </div>
 @endif
 
 @if(session('error'))
-    <div class="alert alert-danger" style="position: fixed; top: 20px; left: 50%; transform: translateX(-50%); z-index: 9999; width: 80%">
-        <span class="close-btn" style="position: absolute; top: 10px; right: 20px; cursor: pointer; font-size: 20px; font-weight: bold; color: black;">&times;</span>
+    <div class="alert" id="alertBox" style="background-color: #9213139d; color: #fff; position: fixed; top: 20px; left: 50%; transform: translateX(-50%); z-index: 9999; width: 60%; padding: 15px 20px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); font-size: 16px;">
+        <span class="close-btn" onclick="closeAlert()" style="position: absolute; top: 10px; right: 20px; cursor: pointer; font-size: 22px; font-weight: bold;">&times;</span>
         {{ session('error') }}
     </div>
 @endif
+
+<script>
+    // Auto-hide after 3 seconds with fade-out
+    setTimeout(function () {
+        let alertBox = document.getElementById('alertBox');
+        if (alertBox) {
+            alertBox.style.transition = "opacity 0.5s ease";
+            alertBox.style.opacity = 0;
+            setTimeout(() => alertBox.remove(), 500); // remove after fade
+        }
+    }, 3000);
+
+    // Close button functionality
+    function closeAlert() {
+        let alertBox = document.getElementById('alertBox');
+        if (alertBox) {
+            alertBox.remove();
+        }
+    }
+</script>
+
 
             <!-- Hero Section -->
             <div class="containers">
@@ -158,8 +179,8 @@
             </div>
             <!-- Services upper -->
             <div class="custom-seo-container">
-                <div class="custom-blog-container text-center">
-                    <span class="custom-blog-badge" data-aos="fade-left" data-aos-duration="1000" style="width:170px"><h5>Our Services</h5></span>
+                <div class="custom-section text-center">
+                    <span class="custom-tag1" data-aos="fade-left" data-aos-duration="1000" style="width:140px"><h6>Our Services</h6></span>
                     
                 </div>
             
@@ -207,12 +228,16 @@
  
 
 <div class="custom-section mt-5">
-                <span class="custom-tag1" id="tag" data-aos="fade-left" data-aos-duration="700" style="width:160px">
-                    How It works
-                </span>
-                <h2>Work Process Of ONALO MEDIA</h2>
+               
+                
             </div>
+             <div class="custom-blog-container text-center">
+                    <span class="custom-blog-badge" data-aos="fade-left" data-aos-duration="1000" style="width:140px"><h6>How It works</h6></span>
+               
             
+                <h1 class="custom-seo-title">
+                    Work Process Of ONALO MEDIA
+                </h1>
             <div class="custom-container2">
                 <div class="custom-left">
                     <div class="custom-card" data-aos="fade-right" data-aos-duration="700">
@@ -733,7 +758,7 @@
             <!-- Contact US -->
             <div class="custom-testimonials-container mt-r">
                 <div class="custom-blog-container text-center">
-                    <span class="custom-blog-badge" data-aos="fade-left" data-aos-duration="1000" style="width:160px">CONTACT US</span>
+                    <span class="custom-blog-badge" data-aos="fade-left" data-aos-duration="1000" style="width:150px">CONTACT US</span>
                     
                 </div>
                 <div class="custom-testimonials-content">
@@ -751,7 +776,7 @@
                 <div class="contact-wrapper" id="contactWrapper">
                     <div class="form-container">
                         <h1 class="form-title">Get in Touch</h1>
-                        <form action="{{ url('/home') }}" method="POST" class="contact-form">
+                        <form action="{{ url('/contact') }}" method="POST" class="contact-form">
                             @csrf
                             <div class="form-info-boxes m-2">
                                 <input type="text" name="first_name" class="form-input " placeholder="First Name" required />
@@ -968,12 +993,13 @@
                             <button type="submit" class="form-btn">
                                 Consultation <span>→</span>
                             </button>
+                         
+
+
                         </form>
                     </div>
                 
-                    <div class="map">
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3395.0729682372767!2d-8.068428599999999!3d31.686573099999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xdafeb9ee02fc949%3A0xb04ff69a32799e87!2sBab%20Essour!5e0!3m2!1sen!2sus!4v1743104191375!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                    </div>
+                    <div style="width: 50%"><iframe width="100%" height="600" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://maps.google.com/maps?width=100%25&amp;height=600&amp;hl=en&amp;q=3050,%20Manhattan,%20Kansas%2066506,%20USA+(Onalo%20media)&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed"><a href="https://www.mapsdirections.info/calcular-la-población-en-un-mapa">Mapa de población</a></iframe></div>
                 </div>
                 </div>
                 </div>

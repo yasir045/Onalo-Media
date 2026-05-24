@@ -46,7 +46,7 @@
             <div class="sidebar-header border-bottom" style="background-color: #800000; color: white;">
                 <div class="sidebar-brand">
                     <div class="Logo-bg">
-                        <img src="{{ asset('images/Logo.png') }}" alt="" style="width:100%; height:60px;">
+                        <img src="{{ asset('images/logo.png') }}" alt="" style="width:100%; height:60px;">
                     </div>
                    
                 </div>

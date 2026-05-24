@@ -2,6 +2,25 @@
 
 <div class="container">
     <h2>Job Applications</h2>
+
+    <!-- Job Title Filter -->
+    <div class="mb-3">
+        <label for="jobFilter" class="form-label">Filter by Job Title:</label>
+        <select id="jobFilter" class="form-select" onchange="filterByJob()">
+            <option value="all">All Job Titles</option>
+            @php
+                $jobTitles = [];
+            @endphp
+            @foreach($applications as $app)
+                @if (!in_array($app->job->title, $jobTitles))
+                    <option value="{{ $app->job->title }}">{{ $app->job->title }}</option>
+                    @php $jobTitles[] = $app->job->title; @endphp
+                @endif
+            @endforeach
+        </select>
+    </div>
+
+    <!-- Applications Table -->
     <div class="table-responsive">
         <table class="table table-striped">
             <thead>
@@ -18,7 +37,7 @@
             </thead>
             <tbody>
                 @foreach ($applications as $app)
-                <tr>
+                <tr data-title="{{ strtolower($app->job->title) }}">
                     <td>{{ $app->id }}</td>
                     <td>{{ $app->job->title }}</td>
                     <td>{{ $app->full_name }}</td>
@@ -38,7 +57,25 @@
             </tbody>
         </table>
     </div>
+
     {{ $applications->links() }}
 </div>
+
+<!-- JavaScript Filter -->
+<script>
+    function filterByJob() {
+        var selected = document.getElementById("jobFilter").value.toLowerCase();
+        var rows = document.querySelectorAll("tbody tr");
+
+        rows.forEach(function(row) {
+            var title = row.getAttribute("data-title");
+            if (selected === "all" || title === selected) {
+                row.style.display = "";
+            } else {
+                row.style.display = "none";
+            }
+        });
+    }
+</script>
 
 @include('admin.footer')
